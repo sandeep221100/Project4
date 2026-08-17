@@ -1,0 +1,801 @@
+﻿category,section_order,section,question_id,question,question_type,required,options,conditional_on,condition_value,help_text,resume_field,order
+Students & Interns,1,Contact details,students-interns_1,What is your full name?,text,TRUE,,,,Your legal first and last name.,contact.fullName,1
+Students & Interns,1,Contact details,students-interns_2,How should your name appear on your resume?,text,FALSE,,,,Usually the same as above — change it if you go by something different professionally.,contact.resumeName,2
+Students & Interns,1,Contact details,students-interns_3,What email should employers contact you on?,email,TRUE,,,,"Use a clean, professional address.",contact.email,3
+Students & Interns,1,Contact details,students-interns_4,What phone number should employers use to reach you?,phone,TRUE,,,,Include your country code if you're applying internationally.,contact.phone,4
+Students & Interns,1,Contact details,students-interns_5,What city and state/country are you based in?,text,TRUE,,,,"e.g. Austin, TX or Manchester, UK.",contact.location,5
+Students & Interns,1,Contact details,students-interns_6,What's your LinkedIn profile URL?,url,FALSE,,,,,contact.linkedinUrl,6
+Students & Interns,1,Contact details,students-interns_7,"Do you have a portfolio, personal website, or GitHub to share?",url,FALSE,,,,"Paste the link — especially useful if you have code, writing, or design samples to show.",contact.portfolioUrl,7
+Students & Interns,2,Education,students-interns_31,What degree or qualification did you earn (or are working toward)?,text,TRUE,,,,,education[].qualification,8
+Students & Interns,2,Education,students-interns_32,What did you study?,text,FALSE,,,,Your major or field of study.,education[].subject,9
+Students & Interns,2,Education,students-interns_33,"What school, college, or university is this?",text,TRUE,,,,,education[].institution,10
+Students & Interns,2,Education,students-interns_34,Where is this institution located?,text,FALSE,,,,,education[].location,11
+Students & Interns,2,Education,students-interns_35,When did you start?,date,FALSE,,,,,education[].startDate,12
+Students & Interns,2,Education,students-interns_36,When did you graduate (or expect to)?,date,TRUE,,,,,education[].endDate,13
+Students & Interns,2,Education,students-interns_37,What was your GPA or final result? (optional),number,FALSE,,,,,education[].result,14
+Students & Interns,2,Education,students-interns_38,"Do you have academic honors, distinctions, or a notable GPA to mention?",yesno,FALSE,,,,,education[].honours,15
+Students & Interns,2,Education,students-interns_39,Do you have a second degree or qualification to add?,yesno,FALSE,,,,,education[],16
+Students & Interns,2,Education,students-interns_40,"Enter the degree, institution, and dates for your second qualification.",text,FALSE,,students-interns_39,YES,,education[].details[],17
+Students & Interns,3,Professional identity,students-interns_8,What role are you targeting?,text,TRUE,,,,The specific job title you want your resume to be built around.,professionalIdentity.targetRole,18
+Students & Interns,3,Professional identity,students-interns_9,Is there a second/alternative role title you'd also consider?,text,FALSE,,,,Optional — helps if you're open to more than one path.,professionalIdentity.alternativeRole,19
+Students & Interns,3,Professional identity,students-interns_10,"In one line, how would you describe yourself professionally?",text,FALSE,,,,"A short headline that sits under your name, e.g. ""Data-driven Marketing Analyst | 3 yrs in SaaS"".",professionalIdentity.headline,20
+Students & Interns,3,Professional identity,students-interns_52,"What's the work you're proudest of, or your strongest skill area?",textarea,FALSE,,,,,professionalIdentity.strongestWork,21
+Students & Interns,3,Professional identity,students-interns_53,What 3-4 qualities or strengths best describe how you work?,text,FALSE,,,,"e.g. detail-oriented, fast learner, calm under pressure.",professionalIdentity.qualities[],22
+Students & Interns,3,Professional identity,students-interns_54,What's the next step you're aiming for in your career?,text,FALSE,,,,,professionalIdentity.nextRole,23
+Students & Interns,3,Professional identity,students-interns_55,What industries or types of companies interest you most?,text,FALSE,,,,,professionalIdentity.industries,24
+Students & Interns,3,Professional identity,students-interns_56,What kind of problems or projects do you enjoy working on?,text,FALSE,,,,,professionalIdentity.preferredProblems,25
+Students & Interns,3,Professional identity,students-interns_57,What sets you apart from other candidates for this kind of role?,text,FALSE,,,,,professionalIdentity.differentiator,26
+Students & Interns,3,Professional identity,students-interns_58,What value or impact have you created in past roles or projects?,textarea,FALSE,,,,,professionalIdentity.valueCreated,27
+Students & Interns,3,Professional identity,students-interns_59,How would you describe the direction your career is heading?,text,FALSE,,,,,professionalIdentity.careerDirection,28
+Students & Interns,3,Professional identity,students-interns_60,What's the one thing you want an employer to take away about you?,text,FALSE,,,,,professionalIdentity.employerTakeaway,29
+Students & Interns,4,Professional summary,students-interns_51,Write a short professional summary in your own words.,textarea,TRUE,,,,"A few sentences on your background, strengths, and what you're looking for next. We'll help tighten this up.",summary,30
+Students & Interns,5,Skills,students-interns_41,What are your strongest professional or soft skills?,textarea,FALSE,,,,"e.g. communication, leadership, problem-solving — comma-separated.",skills.professional[],31
+Students & Interns,5,Skills,students-interns_42,What tools or software are you comfortable using?,textarea,FALSE,,,,,skills.tools[],32
+Students & Interns,5,Skills,students-interns_81,What technical skills do you have?,textarea,FALSE,,,,"Languages, frameworks, platforms — whatever applies to your field.",skills.technical[],33
+Students & Interns,5,Skills,students-interns_82,What business or domain-specific skills do you have?,text,FALSE,,,,,skills.businessAndDomain[],34
+Students & Interns,5,Skills,students-interns_83,What analytical skills do you bring?,text,FALSE,,,,,skills.analytical[],35
+Students & Interns,5,Skills,students-interns_84,How would you describe your communication and leadership skills?,text,FALSE,,,,,skills.communicationAndLeadership[],36
+Students & Interns,5,Skills,students-interns_85,Any additional tools you're proficient in?,text,FALSE,,,,,skills.tools[],37
+Students & Interns,5,Skills,students-interns_86,What programming languages or technical systems do you know?,text,FALSE,,,,,skills.programmingAndSystems[],38
+Students & Interns,5,Skills,students-interns_89,What's the skill you're strongest at?,text,FALSE,,,,,skills.strongest[],39
+Students & Interns,5,Skills,students-interns_90,What's a skill you're actively developing?,text,FALSE,,,,,skills.improving[],40
+Students & Interns,6,Projects,students-interns_43,Do you have a project you'd like to include?,yesno,FALSE,,,,,projects[],41
+Students & Interns,6,Projects,students-interns_44,"What's the project called, and what was it about?",text,TRUE,,students-interns_43,YES,,projects[].name,42
+Students & Interns,6,Projects,students-interns_45,What did you personally build or contribute?,textarea,TRUE,,students-interns_43,YES,,projects[].contribution[],43
+Students & Interns,6,Projects,students-interns_46,What tools or technologies did you use?,text,FALSE,,students-interns_43,YES,,projects[].tools[],44
+Students & Interns,6,Projects,students-interns_47,What was the result or impact?,text,FALSE,,students-interns_43,YES,,projects[].result,45
+Students & Interns,6,Projects,students-interns_48,Do you have another project to add?,yesno,FALSE,,students-interns_43,YES,,projects[],46
+Students & Interns,6,Projects,students-interns_91,Would you like to add another project?,yesno,FALSE,,,,,projects[],47
+Students & Interns,6,Projects,students-interns_92,What's this project called?,text,FALSE,,students-interns_91,YES,,projects[].name,48
+Students & Interns,6,Projects,students-interns_93,What was the project about?,text,FALSE,,students-interns_91,YES,,projects[].purpose,49
+Students & Interns,6,Projects,students-interns_94,What was your role on this project?,text,FALSE,,students-interns_91,YES,,projects[].role,50
+Students & Interns,6,Projects,students-interns_95,What did you personally build or contribute?,textarea,FALSE,,students-interns_91,YES,,projects[].contribution[],51
+Students & Interns,6,Projects,students-interns_96,What tools or technologies did you use?,text,FALSE,,students-interns_91,YES,,projects[].tools[],52
+Students & Interns,6,Projects,students-interns_97,What was the result or impact?,text,FALSE,,students-interns_91,YES,,projects[].result,53
+Students & Interns,6,Projects,students-interns_98,Who was this project for?,text,FALSE,,students-interns_91,YES,"e.g. a client, your school, a hackathon, personal use.",projects[].audience,54
+Students & Interns,6,Projects,students-interns_99,"Is there a link to this project (GitHub, live site, etc.)?",url,FALSE,,students-interns_91,YES,,projects[].url,55
+Students & Interns,6,Projects,students-interns_100,Anything else worth noting about this project?,text,FALSE,,students-interns_91,YES,,projects[].details[],56
+Students & Interns,7,Experience,students-interns_11,"Do you have work experience (a job, internship, or similar) to add?",yesno,TRUE,,,,,experience[],57
+Students & Interns,7,Experience,students-interns_12,What's your job title?,text,TRUE,,students-interns_11,YES,,experience[].title,58
+Students & Interns,7,Experience,students-interns_13,What company or organization is this?,text,TRUE,,students-interns_11,YES,,experience[].employer,59
+Students & Interns,7,Experience,students-interns_14,Where is/was this role based?,text,FALSE,,students-interns_11,YES,"City and state/country, or ""Remote"".",experience[].location,60
+Students & Interns,7,Experience,students-interns_15,When did you start?,date,TRUE,,students-interns_11,YES,,experience[].startDate,61
+Students & Interns,7,Experience,students-interns_16,When did this role end? Leave blank if it's current.,date,FALSE,,students-interns_11,YES,,experience[].endDate,62
+Students & Interns,7,Experience,students-interns_17,What did you actually do in this role?,textarea,TRUE,,students-interns_11,YES,A few bullet points of your main responsibilities.,experience[].responsibilities[],63
+Students & Interns,7,Experience,students-interns_18,What are you most proud of achieving in this role?,textarea,FALSE,,students-interns_11,YES,"Focus on outcomes, not just tasks.",experience[].achievements[],64
+Students & Interns,7,Experience,students-interns_19,What measurable results did you deliver?,textarea,FALSE,,students-interns_11,YES,"Numbers, percentages, or concrete outcomes if you have them.",experience[].results[],65
+Students & Interns,7,Experience,students-interns_20,"What tools, software, or technologies did you use?",text,FALSE,,students-interns_11,YES,,experience[].tools[],66
+Students & Interns,7,Experience,students-interns_21,Do you have a previous (earlier) role to add as well?,yesno,FALSE,,,,,experience[],67
+Students & Interns,7,Experience,students-interns_22,What company or organization was this?,text,FALSE,,students-interns_21,YES,,experience[].employer,68
+Students & Interns,7,Experience,students-interns_23,What was your job title?,text,FALSE,,students-interns_21,YES,,experience[].title,69
+Students & Interns,7,Experience,students-interns_24,Where was this role based?,text,FALSE,,students-interns_21,YES,,experience[].location,70
+Students & Interns,7,Experience,students-interns_25,What were the start and end dates for this role?,text,FALSE,,students-interns_21,YES,e.g. Jan 2019 – Mar 2021.,experience[].sourceDetails,71
+Students & Interns,7,Experience,students-interns_26,What did you do in this role?,textarea,FALSE,,students-interns_21,YES,,experience[].responsibilities[],72
+Students & Interns,7,Experience,students-interns_27,What are you most proud of achieving here?,textarea,FALSE,,students-interns_21,YES,,experience[].achievements[],73
+Students & Interns,7,Experience,students-interns_28,What measurable results did you deliver?,textarea,FALSE,,students-interns_21,YES,,experience[].results[],74
+Students & Interns,7,Experience,students-interns_29,"What tools, software, or technologies did you use?",text,FALSE,,students-interns_21,YES,,experience[].tools[],75
+Students & Interns,7,Experience,students-interns_30,Do you have another (third) role to add?,yesno,FALSE,,students-interns_21,YES,,experience[],76
+Students & Interns,7,Experience,students-interns_61,Do you want to add this additional role's details?,yesno,FALSE,,,,,experience[],77
+Students & Interns,7,Experience,students-interns_62,"What company, dates, and title was this?",text,FALSE,,students-interns_61,YES,"One line is fine, e.g. ""Analyst, Acme Co, 2016–2018"".",experience[].sourceDetails,78
+Students & Interns,7,Experience,students-interns_63,What did you do in this role?,textarea,FALSE,,students-interns_61,YES,,experience[].responsibilities[],79
+Students & Interns,7,Experience,students-interns_64,What are you most proud of achieving here?,textarea,FALSE,,students-interns_61,YES,,experience[].achievements[],80
+Students & Interns,7,Experience,students-interns_65,What measurable results did you deliver?,textarea,FALSE,,students-interns_61,YES,,experience[].results[],81
+Students & Interns,7,Experience,students-interns_66,What problems did you solve in this role?,textarea,FALSE,,students-interns_61,YES,,experience[].problemsSolved[],82
+Students & Interns,7,Experience,students-interns_67,Did you lead or manage anyone in this role?,yesno,FALSE,,students-interns_61,YES,,experience[].leadershipScope,83
+Students & Interns,7,Experience,students-interns_68,"What tools, software, or technologies did you use?",text,FALSE,,students-interns_61,YES,,experience[].tools[],84
+Students & Interns,7,Experience,students-interns_69,"Why did you leave, or what prompted the move? (optional)",text,FALSE,,students-interns_61,YES,Only include this if it's relevant — you can leave it blank.,experience[].departureContext,85
+Students & Interns,8,Certifications,students-interns_71,Do you have any certifications or licenses to add?,yesno,FALSE,,,,,certifications[],86
+Students & Interns,8,Certifications,students-interns_72,What's the certification called?,text,TRUE,,students-interns_71,YES,,certifications[].name,87
+Students & Interns,8,Certifications,students-interns_73,Who issued it?,text,TRUE,,students-interns_71,YES,,certifications[].issuer,88
+Students & Interns,8,Certifications,students-interns_74,When did you obtain it?,date,FALSE,,students-interns_71,YES,,certifications[].obtainedDate,89
+Students & Interns,8,Certifications,students-interns_75,"Does it expire? If so, when?",date,FALSE,,students-interns_71,YES,,certifications[].expiryDate,90
+Students & Interns,8,Certifications,students-interns_76,Do you have a credential ID or number? (optional),text,FALSE,,students-interns_71,YES,,certifications[].credentialNumber,91
+Students & Interns,8,Certifications,students-interns_77,Is this certification still active?,yesno,FALSE,,students-interns_71,YES,,certifications[].active,92
+Students & Interns,8,Certifications,students-interns_79,Do you have another certification to add?,yesno,FALSE,,students-interns_71,YES,,certifications[],93
+Students & Interns,8,Certifications,students-interns_80,How is this certification relevant to the role you want?,text,FALSE,,students-interns_71,YES,,certifications[].details[],94
+Students & Interns,9,Achievements,students-interns_49,Have you won any awards or achievements worth mentioning?,yesno,FALSE,,,,,achievements[],95
+Students & Interns,9,Achievements,students-interns_50,What was the award or achievement?,text,FALSE,,students-interns_49,YES,,achievements[].achievement,96
+Students & Interns,9,Achievements,students-interns_101,Do you have another achievement to add?,yesno,FALSE,,,,,achievements[],97
+Students & Interns,9,Achievements,students-interns_102,What was the achievement?,text,FALSE,,students-interns_101,YES,,achievements[].achievement,98
+Students & Interns,9,Achievements,students-interns_103,"Who recognized it, and when?",text,FALSE,,students-interns_101,YES,,achievements[].issuer,99
+Students & Interns,9,Achievements,students-interns_104,What was the result or significance of this achievement?,text,FALSE,,students-interns_101,YES,,achievements[].result,100
+Students & Interns,10,Additional professional information,students-interns_70,Anything else about your work history worth mentioning?,yesno,FALSE,,,,"Optional — freelance gigs, short contracts, career breaks, etc.",additionalProfessionalInformation.otherExperience,101
+Students & Interns,10,Additional professional information,students-interns_78,Any relevant training or coursework to mention?,yesno,FALSE,,students-interns_71,YES,,additionalProfessionalInformation.training,102
+Students & Interns,10,Additional professional information,students-interns_110,Anything else worth adding to your resume?,text,FALSE,,,,Optional — anything that didn't fit above.,additionalProfessionalInformation.additionalAchievements,103
+Students & Interns,11,Publications,students-interns_105,Do you have any publications to include?,yesno,FALSE,,,,,publications[],104
+Students & Interns,11,Publications,students-interns_106,"What did you publish, where, and when?",text,FALSE,,students-interns_105,YES,,publications[].title,105
+Students & Interns,12,Leadership,students-interns_107,Do you have leadership or volunteering experience to add?,yesno,FALSE,,,,,leadershipVolunteering[],106
+Students & Interns,12,Leadership,students-interns_108,"What was the role, organization, and what did you contribute?",textarea,FALSE,,students-interns_107,YES,,leadershipVolunteering[].role,107
+Students & Interns,13,Volunteering,students-interns_109,Is there volunteer work you'd like to include separately?,yesno,FALSE,,,,,leadershipVolunteering[],108
+Students & Interns,14,Languages,students-interns_87,What languages are you proficient in?,text,FALSE,,,,,languages[].language,109
+Students & Interns,14,Languages,students-interns_88,How would you rate your proficiency in each?,text,FALSE,,,,"e.g. Fluent, Conversational, Basic.",languages[].proficiency,110
+Students & Interns,15,Job preferences,students-interns_111,What job titles are you interested in?,text,TRUE,,,,,nonResume.jobPreferences.titles,111
+Students & Interns,15,Job preferences,students-interns_112,Any alternative job titles you'd also consider?,text,FALSE,,,,,nonResume.jobPreferences.alternativeTitles,112
+Students & Interns,15,Job preferences,students-interns_113,Which industries are you interested in?,text,FALSE,,,,,nonResume.jobPreferences.industries,113
+Students & Interns,15,Job preferences,students-interns_114,Are there specific companies you'd love to work for?,text,FALSE,,,,,nonResume.jobPreferences.priorityCompanies,114
+Students & Interns,15,Job preferences,students-interns_115,Are there companies or types of roles you'd like to avoid?,text,FALSE,,,,,nonResume.jobPreferences.avoidedCompaniesOrRoles,115
+Students & Interns,15,Job preferences,students-interns_119,What employment type(s) are you looking for?,multiselect,FALSE,Full-time|Part-time|Internship|Contract|Freelance,,,,nonResume.jobPreferences.employmentTypes,116
+Students & Interns,16,Location preferences,students-interns_116,What locations are you open to working in?,text,TRUE,,,,,nonResume.locationPreferences.locations,117
+Students & Interns,16,Location preferences,students-interns_117,Are you open to relocating?,yesno,FALSE,,,,,nonResume.locationPreferences.relocate,118
+Students & Interns,16,Location preferences,students-interns_118,What's your preferred work arrangement?,dropdown,FALSE,Remote|Hybrid|On-site|Any,,,,nonResume.locationPreferences.workArrangement,119
+Students & Interns,17,Salary preferences,students-interns_120,What's your minimum expected salary or rate? (optional),text,FALSE,,,,"You can list it as annual, hourly, or per-project.",nonResume.salaryPreferences.minimum,120
+Students & Interns,18,Availability,students-interns_121,When can you start?,date,FALSE,,,,,nonResume.availability.startDate,121
+Students & Interns,18,Availability,students-interns_122,What's your notice period or expected availability?,text,FALSE,,,,"e.g. Immediately available, 2 weeks, 30 days.",nonResume.availability.noticePeriod,122
+Students & Interns,18,Availability,students-interns_127,Are you willing to travel for work?,yesno,FALSE,,,,,nonResume.availability.travel,123
+Students & Interns,18,Availability,students-interns_130,Anything else about your availability worth noting?,text,FALSE,,,,,nonResume.availability.additional,124
+Students & Interns,19,Work authorization,students-interns_123,Which country/countries are you authorized to work in?,text,TRUE,,,,,nonResume.workAuthorization.countries,125
+Students & Interns,19,Work authorization,students-interns_124,Will you require visa or work sponsorship?,yesno,FALSE,,,,,nonResume.workAuthorization.sponsorship,126
+Students & Interns,19,Work authorization,students-interns_125,What's your current work authorization status?,dropdown,FALSE,Citizen|Permanent Resident|Work Visa|Student Visa (OPT/CPT)|Requires Sponsorship,,,,nonResume.workAuthorization.status,127
+Students & Interns,19,Work authorization,students-interns_126,Does your work authorization have an expiry date? (optional),date,FALSE,,,,,nonResume.workAuthorization.expiry,128
+Students & Interns,19,Work authorization,students-interns_128,Do you have any work restrictions we should know about?,yesno,FALSE,,,,,nonResume.workAuthorization.restrictions,129
+Students & Interns,19,Work authorization,students-interns_129,Can your work authorization be verified if asked?,yesno,FALSE,,,,,nonResume.workAuthorization.verification,130
+Students & Interns,20,Application information,students-interns_131,Do you have a resume file ready to attach?,yesno,FALSE,,,,,nonResume.applicationInformation.hasResume,131
+Students & Interns,20,Application information,students-interns_132,Do you have a cover letter ready to attach?,yesno,FALSE,,,,,nonResume.applicationInformation.hasCoverLetter,132
+Students & Interns,20,Application information,students-interns_133,Do you have a portfolio to attach or link?,yesno,FALSE,,,,,nonResume.applicationInformation.hasPortfolio,133
+Students & Interns,20,Application information,students-interns_134,Do you have references you're able to share?,yesno,FALSE,,,,,nonResume.applicationInformation.hasReferences,134
+Students & Interns,20,Application information,students-interns_135,Who would you list as your preferred reference?,text,FALSE,,students-interns_134,YES,,nonResume.applicationInformation.preferredReference,135
+Students & Interns,20,Application information,students-interns_136,What company are they associated with?,text,FALSE,,students-interns_134,YES,,nonResume.applicationInformation.referenceCompany,136
+Students & Interns,20,Application information,students-interns_137,What's the best way to contact them?,text,FALSE,,students-interns_134,YES,,nonResume.applicationInformation.referenceContact,137
+Students & Interns,20,Application information,students-interns_138,How did you typically hear about roles like this?,text,FALSE,,,,"e.g. referral, LinkedIn, job board.",nonResume.applicationInformation.opportunitySource,138
+Students & Interns,20,Application information,students-interns_139,How would you summarize yourself in one line for an application form?,text,FALSE,,,,,nonResume.applicationInformation.standardSummary,139
+Students & Interns,20,Application information,students-interns_140,"How would you answer ""Tell me about yourself"" in a couple of sentences?",textarea,FALSE,,,,,nonResume.applicationInformation.standardTellMeAboutYourself,140
+Students & Interns,21,Application automation,students-interns_141,For automated applications: what job titles should we search for?,text,FALSE,,,,,nonResume.automationInformation.titles,141
+Students & Interns,21,Application automation,students-interns_142,Any alternative titles to search for as well?,text,FALSE,,,,,nonResume.automationInformation.alternativeTitles,142
+Students & Interns,21,Application automation,students-interns_143,Any priority companies to target first?,text,FALSE,,,,,nonResume.automationInformation.priorityCompanies,143
+Students & Interns,21,Application automation,students-interns_144,Any companies or industries to avoid entirely?,text,FALSE,,,,,nonResume.automationInformation.avoidedCompaniesOrIndustries,144
+Students & Interns,21,Application automation,students-interns_145,What locations should automated searches focus on?,text,FALSE,,,,,nonResume.automationInformation.locations,145
+Students & Interns,21,Application automation,students-interns_146,What's the minimum salary automated applications should filter for?,text,FALSE,,,,,nonResume.automationInformation.minimumSalary,146
+Students & Interns,21,Application automation,students-interns_147,What employment types and arrangements should be included?,text,FALSE,,,,"e.g. full-time remote, contract hybrid.",nonResume.automationInformation.employmentTypesAndArrangements,147
+Students & Interns,21,Application automation,students-interns_148,How many years of experience should be reflected in applications?,number,FALSE,,,,,nonResume.automationInformation.experienceYears,148
+Students & Interns,21,Application automation,students-interns_149,Why are you interested in these kinds of roles?,textarea,FALSE,,,,,nonResume.automationInformation.whyInterested,149
+Students & Interns,21,Application automation,students-interns_150,Why should an employer hire you for these roles?,textarea,FALSE,,,,,nonResume.automationInformation.whyHire,150
+Students & Interns,22,Additional application information,students-interns_151,What's your date of birth? (only if a specific application requires it),date,FALSE,,,,,nonResume.applicationOnlyInformation.dateOfBirth,151
+Students & Interns,22,Additional application information,students-interns_152,What's your nationality? (only if a specific application requires it),text,FALSE,,,,,nonResume.applicationOnlyInformation.nationality,152
+Students & Interns,22,Additional application information,students-interns_153,Do you have a document proving your work authorization?,text,FALSE,,,,,nonResume.applicationOnlyInformation.workAuthorizationDocument,153
+Students & Interns,22,Additional application information,students-interns_154,Have you previously worked for this company?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.previouslyWorkedForCompany,154
+Students & Interns,22,Additional application information,students-interns_155,Have you previously applied to this company?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.previouslyApplied,155
+Students & Interns,22,Additional application information,students-interns_156,Are you subject to any employment restriction (e.g. non-compete)?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.employmentRestriction,156
+Students & Interns,22,Additional application information,students-interns_157,Do you need any accommodation for an interview?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.interviewAccommodation,157
+Students & Interns,22,Additional application information,students-interns_158,Do you need any accommodation in the workplace?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.workplaceAccommodation,158
+Students & Interns,22,Additional application information,students-interns_159,Anything else you'd like included in applications?,text,FALSE,,,,,nonResume.applicationOnlyInformation.other,159
+Students & Interns,22,Additional application information,students-interns_160,Do you confirm the information you've provided is accurate?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.confirmation,160
+Freshers & Entry-Level,1,Contact details,freshers-entry-level_1,What is your full name?,text,TRUE,,,,Your legal first and last name.,contact.fullName,1
+Freshers & Entry-Level,1,Contact details,freshers-entry-level_2,How should your name appear on your resume?,text,FALSE,,,,Usually the same as above — change it if you go by something different professionally.,contact.resumeName,2
+Freshers & Entry-Level,1,Contact details,freshers-entry-level_3,What email should employers contact you on?,email,TRUE,,,,"Use a clean, professional address.",contact.email,3
+Freshers & Entry-Level,1,Contact details,freshers-entry-level_4,What phone number should employers use to reach you?,phone,TRUE,,,,Include your country code if you're applying internationally.,contact.phone,4
+Freshers & Entry-Level,1,Contact details,freshers-entry-level_5,What city and state/country are you based in?,text,TRUE,,,,"e.g. Austin, TX or Manchester, UK.",contact.location,5
+Freshers & Entry-Level,1,Contact details,freshers-entry-level_6,What's your LinkedIn profile URL?,url,FALSE,,,,,contact.linkedinUrl,6
+Freshers & Entry-Level,1,Contact details,freshers-entry-level_7,"Do you have a portfolio, personal website, or GitHub to share?",url,FALSE,,,,"Paste the link — especially useful if you have code, writing, or design samples to show.",contact.portfolioUrl,7
+Freshers & Entry-Level,2,Professional identity,freshers-entry-level_8,What role are you targeting?,text,TRUE,,,,The specific job title you want your resume to be built around.,professionalIdentity.targetRole,8
+Freshers & Entry-Level,2,Professional identity,freshers-entry-level_9,Is there a second/alternative role title you'd also consider?,text,FALSE,,,,Optional — helps if you're open to more than one path.,professionalIdentity.alternativeRole,9
+Freshers & Entry-Level,2,Professional identity,freshers-entry-level_10,"In one line, how would you describe yourself professionally?",text,FALSE,,,,"A short headline that sits under your name, e.g. ""Data-driven Marketing Analyst | 3 yrs in SaaS"".",professionalIdentity.headline,10
+Freshers & Entry-Level,2,Professional identity,freshers-entry-level_52,"What's the work you're proudest of, or your strongest skill area?",textarea,FALSE,,,,,professionalIdentity.strongestWork,11
+Freshers & Entry-Level,2,Professional identity,freshers-entry-level_53,What 3-4 qualities or strengths best describe how you work?,text,FALSE,,,,"e.g. detail-oriented, fast learner, calm under pressure.",professionalIdentity.qualities[],12
+Freshers & Entry-Level,2,Professional identity,freshers-entry-level_54,What's the next step you're aiming for in your career?,text,FALSE,,,,,professionalIdentity.nextRole,13
+Freshers & Entry-Level,2,Professional identity,freshers-entry-level_55,What industries or types of companies interest you most?,text,FALSE,,,,,professionalIdentity.industries,14
+Freshers & Entry-Level,2,Professional identity,freshers-entry-level_56,What kind of problems or projects do you enjoy working on?,text,FALSE,,,,,professionalIdentity.preferredProblems,15
+Freshers & Entry-Level,2,Professional identity,freshers-entry-level_57,What sets you apart from other candidates for this kind of role?,text,FALSE,,,,,professionalIdentity.differentiator,16
+Freshers & Entry-Level,2,Professional identity,freshers-entry-level_58,What value or impact have you created in past roles or projects?,textarea,FALSE,,,,,professionalIdentity.valueCreated,17
+Freshers & Entry-Level,2,Professional identity,freshers-entry-level_59,How would you describe the direction your career is heading?,text,FALSE,,,,,professionalIdentity.careerDirection,18
+Freshers & Entry-Level,2,Professional identity,freshers-entry-level_60,What's the one thing you want an employer to take away about you?,text,FALSE,,,,,professionalIdentity.employerTakeaway,19
+Freshers & Entry-Level,3,Professional summary,freshers-entry-level_51,Write a short professional summary in your own words.,textarea,TRUE,,,,"A few sentences on your background, strengths, and what you're looking for next. We'll help tighten this up.",summary,20
+Freshers & Entry-Level,4,Education,freshers-entry-level_31,What degree or qualification did you earn (or are working toward)?,text,TRUE,,,,,education[].qualification,21
+Freshers & Entry-Level,4,Education,freshers-entry-level_32,What did you study?,text,FALSE,,,,Your major or field of study.,education[].subject,22
+Freshers & Entry-Level,4,Education,freshers-entry-level_33,"What school, college, or university is this?",text,TRUE,,,,,education[].institution,23
+Freshers & Entry-Level,4,Education,freshers-entry-level_34,Where is this institution located?,text,FALSE,,,,,education[].location,24
+Freshers & Entry-Level,4,Education,freshers-entry-level_35,When did you start?,date,FALSE,,,,,education[].startDate,25
+Freshers & Entry-Level,4,Education,freshers-entry-level_36,When did you graduate (or expect to)?,date,TRUE,,,,,education[].endDate,26
+Freshers & Entry-Level,4,Education,freshers-entry-level_37,What was your GPA or final result? (optional),number,FALSE,,,,,education[].result,27
+Freshers & Entry-Level,4,Education,freshers-entry-level_38,"Do you have academic honors, distinctions, or a notable GPA to mention?",yesno,FALSE,,,,,education[].honours,28
+Freshers & Entry-Level,4,Education,freshers-entry-level_39,Do you have a second degree or qualification to add?,yesno,FALSE,,,,,education[],29
+Freshers & Entry-Level,4,Education,freshers-entry-level_40,"Enter the degree, institution, and dates for your second qualification.",text,FALSE,,freshers-entry-level_39,YES,,education[].details[],30
+Freshers & Entry-Level,5,Skills,freshers-entry-level_41,What are your strongest professional or soft skills?,textarea,FALSE,,,,"e.g. communication, leadership, problem-solving — comma-separated.",skills.professional[],31
+Freshers & Entry-Level,5,Skills,freshers-entry-level_42,What tools or software are you comfortable using?,textarea,FALSE,,,,,skills.tools[],32
+Freshers & Entry-Level,5,Skills,freshers-entry-level_81,What technical skills do you have?,textarea,FALSE,,,,"Languages, frameworks, platforms — whatever applies to your field.",skills.technical[],33
+Freshers & Entry-Level,5,Skills,freshers-entry-level_82,What business or domain-specific skills do you have?,text,FALSE,,,,,skills.businessAndDomain[],34
+Freshers & Entry-Level,5,Skills,freshers-entry-level_83,What analytical skills do you bring?,text,FALSE,,,,,skills.analytical[],35
+Freshers & Entry-Level,5,Skills,freshers-entry-level_84,How would you describe your communication and leadership skills?,text,FALSE,,,,,skills.communicationAndLeadership[],36
+Freshers & Entry-Level,5,Skills,freshers-entry-level_85,Any additional tools you're proficient in?,text,FALSE,,,,,skills.tools[],37
+Freshers & Entry-Level,5,Skills,freshers-entry-level_86,What programming languages or technical systems do you know?,text,FALSE,,,,,skills.programmingAndSystems[],38
+Freshers & Entry-Level,5,Skills,freshers-entry-level_89,What's the skill you're strongest at?,text,FALSE,,,,,skills.strongest[],39
+Freshers & Entry-Level,5,Skills,freshers-entry-level_90,What's a skill you're actively developing?,text,FALSE,,,,,skills.improving[],40
+Freshers & Entry-Level,6,Projects,freshers-entry-level_43,Do you have a project you'd like to include?,yesno,FALSE,,,,,projects[],41
+Freshers & Entry-Level,6,Projects,freshers-entry-level_44,"What's the project called, and what was it about?",text,TRUE,,freshers-entry-level_43,YES,,projects[].name,42
+Freshers & Entry-Level,6,Projects,freshers-entry-level_45,What did you personally build or contribute?,textarea,TRUE,,freshers-entry-level_43,YES,,projects[].contribution[],43
+Freshers & Entry-Level,6,Projects,freshers-entry-level_46,What tools or technologies did you use?,text,FALSE,,freshers-entry-level_43,YES,,projects[].tools[],44
+Freshers & Entry-Level,6,Projects,freshers-entry-level_47,What was the result or impact?,text,FALSE,,freshers-entry-level_43,YES,,projects[].result,45
+Freshers & Entry-Level,6,Projects,freshers-entry-level_48,Do you have another project to add?,yesno,FALSE,,freshers-entry-level_43,YES,,projects[],46
+Freshers & Entry-Level,6,Projects,freshers-entry-level_91,Would you like to add another project?,yesno,FALSE,,,,,projects[],47
+Freshers & Entry-Level,6,Projects,freshers-entry-level_92,What's this project called?,text,FALSE,,freshers-entry-level_91,YES,,projects[].name,48
+Freshers & Entry-Level,6,Projects,freshers-entry-level_93,What was the project about?,text,FALSE,,freshers-entry-level_91,YES,,projects[].purpose,49
+Freshers & Entry-Level,6,Projects,freshers-entry-level_94,What was your role on this project?,text,FALSE,,freshers-entry-level_91,YES,,projects[].role,50
+Freshers & Entry-Level,6,Projects,freshers-entry-level_95,What did you personally build or contribute?,textarea,FALSE,,freshers-entry-level_91,YES,,projects[].contribution[],51
+Freshers & Entry-Level,6,Projects,freshers-entry-level_96,What tools or technologies did you use?,text,FALSE,,freshers-entry-level_91,YES,,projects[].tools[],52
+Freshers & Entry-Level,6,Projects,freshers-entry-level_97,What was the result or impact?,text,FALSE,,freshers-entry-level_91,YES,,projects[].result,53
+Freshers & Entry-Level,6,Projects,freshers-entry-level_98,Who was this project for?,text,FALSE,,freshers-entry-level_91,YES,"e.g. a client, your school, a hackathon, personal use.",projects[].audience,54
+Freshers & Entry-Level,6,Projects,freshers-entry-level_99,"Is there a link to this project (GitHub, live site, etc.)?",url,FALSE,,freshers-entry-level_91,YES,,projects[].url,55
+Freshers & Entry-Level,6,Projects,freshers-entry-level_100,Anything else worth noting about this project?,text,FALSE,,freshers-entry-level_91,YES,,projects[].details[],56
+Freshers & Entry-Level,7,Experience,freshers-entry-level_11,"Do you have work experience (a job, internship, or similar) to add?",yesno,TRUE,,,,,experience[],57
+Freshers & Entry-Level,7,Experience,freshers-entry-level_12,What's your job title?,text,TRUE,,freshers-entry-level_11,YES,,experience[].title,58
+Freshers & Entry-Level,7,Experience,freshers-entry-level_13,What company or organization is this?,text,TRUE,,freshers-entry-level_11,YES,,experience[].employer,59
+Freshers & Entry-Level,7,Experience,freshers-entry-level_14,Where is/was this role based?,text,FALSE,,freshers-entry-level_11,YES,"City and state/country, or ""Remote"".",experience[].location,60
+Freshers & Entry-Level,7,Experience,freshers-entry-level_15,When did you start?,date,TRUE,,freshers-entry-level_11,YES,,experience[].startDate,61
+Freshers & Entry-Level,7,Experience,freshers-entry-level_16,When did this role end? Leave blank if it's current.,date,FALSE,,freshers-entry-level_11,YES,,experience[].endDate,62
+Freshers & Entry-Level,7,Experience,freshers-entry-level_17,What did you actually do in this role?,textarea,TRUE,,freshers-entry-level_11,YES,A few bullet points of your main responsibilities.,experience[].responsibilities[],63
+Freshers & Entry-Level,7,Experience,freshers-entry-level_18,What are you most proud of achieving in this role?,textarea,FALSE,,freshers-entry-level_11,YES,"Focus on outcomes, not just tasks.",experience[].achievements[],64
+Freshers & Entry-Level,7,Experience,freshers-entry-level_19,What measurable results did you deliver?,textarea,FALSE,,freshers-entry-level_11,YES,"Numbers, percentages, or concrete outcomes if you have them.",experience[].results[],65
+Freshers & Entry-Level,7,Experience,freshers-entry-level_20,"What tools, software, or technologies did you use?",text,FALSE,,freshers-entry-level_11,YES,,experience[].tools[],66
+Freshers & Entry-Level,7,Experience,freshers-entry-level_21,Do you have a previous (earlier) role to add as well?,yesno,FALSE,,,,,experience[],67
+Freshers & Entry-Level,7,Experience,freshers-entry-level_22,What company or organization was this?,text,FALSE,,freshers-entry-level_21,YES,,experience[].employer,68
+Freshers & Entry-Level,7,Experience,freshers-entry-level_23,What was your job title?,text,FALSE,,freshers-entry-level_21,YES,,experience[].title,69
+Freshers & Entry-Level,7,Experience,freshers-entry-level_24,Where was this role based?,text,FALSE,,freshers-entry-level_21,YES,,experience[].location,70
+Freshers & Entry-Level,7,Experience,freshers-entry-level_25,What were the start and end dates for this role?,text,FALSE,,freshers-entry-level_21,YES,e.g. Jan 2019 – Mar 2021.,experience[].sourceDetails,71
+Freshers & Entry-Level,7,Experience,freshers-entry-level_26,What did you do in this role?,textarea,FALSE,,freshers-entry-level_21,YES,,experience[].responsibilities[],72
+Freshers & Entry-Level,7,Experience,freshers-entry-level_27,What are you most proud of achieving here?,textarea,FALSE,,freshers-entry-level_21,YES,,experience[].achievements[],73
+Freshers & Entry-Level,7,Experience,freshers-entry-level_28,What measurable results did you deliver?,textarea,FALSE,,freshers-entry-level_21,YES,,experience[].results[],74
+Freshers & Entry-Level,7,Experience,freshers-entry-level_29,"What tools, software, or technologies did you use?",text,FALSE,,freshers-entry-level_21,YES,,experience[].tools[],75
+Freshers & Entry-Level,7,Experience,freshers-entry-level_30,Do you have another (third) role to add?,yesno,FALSE,,freshers-entry-level_21,YES,,experience[],76
+Freshers & Entry-Level,7,Experience,freshers-entry-level_61,Do you want to add this additional role's details?,yesno,FALSE,,,,,experience[],77
+Freshers & Entry-Level,7,Experience,freshers-entry-level_62,"What company, dates, and title was this?",text,FALSE,,freshers-entry-level_61,YES,"One line is fine, e.g. ""Analyst, Acme Co, 2016–2018"".",experience[].sourceDetails,78
+Freshers & Entry-Level,7,Experience,freshers-entry-level_63,What did you do in this role?,textarea,FALSE,,freshers-entry-level_61,YES,,experience[].responsibilities[],79
+Freshers & Entry-Level,7,Experience,freshers-entry-level_64,What are you most proud of achieving here?,textarea,FALSE,,freshers-entry-level_61,YES,,experience[].achievements[],80
+Freshers & Entry-Level,7,Experience,freshers-entry-level_65,What measurable results did you deliver?,textarea,FALSE,,freshers-entry-level_61,YES,,experience[].results[],81
+Freshers & Entry-Level,7,Experience,freshers-entry-level_66,What problems did you solve in this role?,textarea,FALSE,,freshers-entry-level_61,YES,,experience[].problemsSolved[],82
+Freshers & Entry-Level,7,Experience,freshers-entry-level_67,Did you lead or manage anyone in this role?,yesno,FALSE,,freshers-entry-level_61,YES,,experience[].leadershipScope,83
+Freshers & Entry-Level,7,Experience,freshers-entry-level_68,"What tools, software, or technologies did you use?",text,FALSE,,freshers-entry-level_61,YES,,experience[].tools[],84
+Freshers & Entry-Level,7,Experience,freshers-entry-level_69,"Why did you leave, or what prompted the move? (optional)",text,FALSE,,freshers-entry-level_61,YES,Only include this if it's relevant — you can leave it blank.,experience[].departureContext,85
+Freshers & Entry-Level,8,Certifications,freshers-entry-level_71,Do you have any certifications or licenses to add?,yesno,FALSE,,,,,certifications[],86
+Freshers & Entry-Level,8,Certifications,freshers-entry-level_72,What's the certification called?,text,TRUE,,freshers-entry-level_71,YES,,certifications[].name,87
+Freshers & Entry-Level,8,Certifications,freshers-entry-level_73,Who issued it?,text,TRUE,,freshers-entry-level_71,YES,,certifications[].issuer,88
+Freshers & Entry-Level,8,Certifications,freshers-entry-level_74,When did you obtain it?,date,FALSE,,freshers-entry-level_71,YES,,certifications[].obtainedDate,89
+Freshers & Entry-Level,8,Certifications,freshers-entry-level_75,"Does it expire? If so, when?",date,FALSE,,freshers-entry-level_71,YES,,certifications[].expiryDate,90
+Freshers & Entry-Level,8,Certifications,freshers-entry-level_76,Do you have a credential ID or number? (optional),text,FALSE,,freshers-entry-level_71,YES,,certifications[].credentialNumber,91
+Freshers & Entry-Level,8,Certifications,freshers-entry-level_77,Is this certification still active?,yesno,FALSE,,freshers-entry-level_71,YES,,certifications[].active,92
+Freshers & Entry-Level,8,Certifications,freshers-entry-level_79,Do you have another certification to add?,yesno,FALSE,,freshers-entry-level_71,YES,,certifications[],93
+Freshers & Entry-Level,8,Certifications,freshers-entry-level_80,How is this certification relevant to the role you want?,text,FALSE,,freshers-entry-level_71,YES,,certifications[].details[],94
+Freshers & Entry-Level,9,Achievements,freshers-entry-level_49,Have you won any awards or achievements worth mentioning?,yesno,FALSE,,,,,achievements[],95
+Freshers & Entry-Level,9,Achievements,freshers-entry-level_50,What was the award or achievement?,text,FALSE,,freshers-entry-level_49,YES,,achievements[].achievement,96
+Freshers & Entry-Level,9,Achievements,freshers-entry-level_101,Do you have another achievement to add?,yesno,FALSE,,,,,achievements[],97
+Freshers & Entry-Level,9,Achievements,freshers-entry-level_102,What was the achievement?,text,FALSE,,freshers-entry-level_101,YES,,achievements[].achievement,98
+Freshers & Entry-Level,9,Achievements,freshers-entry-level_103,"Who recognized it, and when?",text,FALSE,,freshers-entry-level_101,YES,,achievements[].issuer,99
+Freshers & Entry-Level,9,Achievements,freshers-entry-level_104,What was the result or significance of this achievement?,text,FALSE,,freshers-entry-level_101,YES,,achievements[].result,100
+Freshers & Entry-Level,10,Additional professional information,freshers-entry-level_70,Anything else about your work history worth mentioning?,yesno,FALSE,,,,"Optional — freelance gigs, short contracts, career breaks, etc.",additionalProfessionalInformation.otherExperience,101
+Freshers & Entry-Level,10,Additional professional information,freshers-entry-level_78,Any relevant training or coursework to mention?,yesno,FALSE,,freshers-entry-level_71,YES,,additionalProfessionalInformation.training,102
+Freshers & Entry-Level,10,Additional professional information,freshers-entry-level_110,Anything else worth adding to your resume?,text,FALSE,,,,Optional — anything that didn't fit above.,additionalProfessionalInformation.additionalAchievements,103
+Freshers & Entry-Level,11,Publications,freshers-entry-level_105,Do you have any publications to include?,yesno,FALSE,,,,,publications[],104
+Freshers & Entry-Level,11,Publications,freshers-entry-level_106,"What did you publish, where, and when?",text,FALSE,,freshers-entry-level_105,YES,,publications[].title,105
+Freshers & Entry-Level,12,Leadership,freshers-entry-level_107,Do you have leadership or volunteering experience to add?,yesno,FALSE,,,,,leadershipVolunteering[],106
+Freshers & Entry-Level,12,Leadership,freshers-entry-level_108,"What was the role, organization, and what did you contribute?",textarea,FALSE,,freshers-entry-level_107,YES,,leadershipVolunteering[].role,107
+Freshers & Entry-Level,13,Volunteering,freshers-entry-level_109,Is there volunteer work you'd like to include separately?,yesno,FALSE,,,,,leadershipVolunteering[],108
+Freshers & Entry-Level,14,Languages,freshers-entry-level_87,What languages are you proficient in?,text,FALSE,,,,,languages[].language,109
+Freshers & Entry-Level,14,Languages,freshers-entry-level_88,How would you rate your proficiency in each?,text,FALSE,,,,"e.g. Fluent, Conversational, Basic.",languages[].proficiency,110
+Freshers & Entry-Level,15,Job preferences,freshers-entry-level_111,What job titles are you interested in?,text,TRUE,,,,,nonResume.jobPreferences.titles,111
+Freshers & Entry-Level,15,Job preferences,freshers-entry-level_112,Any alternative job titles you'd also consider?,text,FALSE,,,,,nonResume.jobPreferences.alternativeTitles,112
+Freshers & Entry-Level,15,Job preferences,freshers-entry-level_113,Which industries are you interested in?,text,FALSE,,,,,nonResume.jobPreferences.industries,113
+Freshers & Entry-Level,15,Job preferences,freshers-entry-level_114,Are there specific companies you'd love to work for?,text,FALSE,,,,,nonResume.jobPreferences.priorityCompanies,114
+Freshers & Entry-Level,15,Job preferences,freshers-entry-level_115,Are there companies or types of roles you'd like to avoid?,text,FALSE,,,,,nonResume.jobPreferences.avoidedCompaniesOrRoles,115
+Freshers & Entry-Level,15,Job preferences,freshers-entry-level_119,What employment type(s) are you looking for?,multiselect,FALSE,Full-time|Part-time|Internship|Contract|Freelance,,,,nonResume.jobPreferences.employmentTypes,116
+Freshers & Entry-Level,16,Location preferences,freshers-entry-level_116,What locations are you open to working in?,text,TRUE,,,,,nonResume.locationPreferences.locations,117
+Freshers & Entry-Level,16,Location preferences,freshers-entry-level_117,Are you open to relocating?,yesno,FALSE,,,,,nonResume.locationPreferences.relocate,118
+Freshers & Entry-Level,16,Location preferences,freshers-entry-level_118,What's your preferred work arrangement?,dropdown,FALSE,Remote|Hybrid|On-site|Any,,,,nonResume.locationPreferences.workArrangement,119
+Freshers & Entry-Level,17,Salary preferences,freshers-entry-level_120,What's your minimum expected salary or rate? (optional),text,FALSE,,,,"You can list it as annual, hourly, or per-project.",nonResume.salaryPreferences.minimum,120
+Freshers & Entry-Level,18,Availability,freshers-entry-level_121,When can you start?,date,FALSE,,,,,nonResume.availability.startDate,121
+Freshers & Entry-Level,18,Availability,freshers-entry-level_122,What's your notice period or expected availability?,text,FALSE,,,,"e.g. Immediately available, 2 weeks, 30 days.",nonResume.availability.noticePeriod,122
+Freshers & Entry-Level,18,Availability,freshers-entry-level_127,Are you willing to travel for work?,yesno,FALSE,,,,,nonResume.availability.travel,123
+Freshers & Entry-Level,18,Availability,freshers-entry-level_130,Anything else about your availability worth noting?,text,FALSE,,,,,nonResume.availability.additional,124
+Freshers & Entry-Level,19,Work authorization,freshers-entry-level_123,Which country/countries are you authorized to work in?,text,TRUE,,,,,nonResume.workAuthorization.countries,125
+Freshers & Entry-Level,19,Work authorization,freshers-entry-level_124,Will you require visa or work sponsorship?,yesno,FALSE,,,,,nonResume.workAuthorization.sponsorship,126
+Freshers & Entry-Level,19,Work authorization,freshers-entry-level_125,What's your current work authorization status?,dropdown,FALSE,Citizen|Permanent Resident|Work Visa|Student Visa (OPT/CPT)|Requires Sponsorship,,,,nonResume.workAuthorization.status,127
+Freshers & Entry-Level,19,Work authorization,freshers-entry-level_126,Does your work authorization have an expiry date? (optional),date,FALSE,,,,,nonResume.workAuthorization.expiry,128
+Freshers & Entry-Level,19,Work authorization,freshers-entry-level_128,Do you have any work restrictions we should know about?,yesno,FALSE,,,,,nonResume.workAuthorization.restrictions,129
+Freshers & Entry-Level,19,Work authorization,freshers-entry-level_129,Can your work authorization be verified if asked?,yesno,FALSE,,,,,nonResume.workAuthorization.verification,130
+Freshers & Entry-Level,20,Application information,freshers-entry-level_131,Do you have a resume file ready to attach?,yesno,FALSE,,,,,nonResume.applicationInformation.hasResume,131
+Freshers & Entry-Level,20,Application information,freshers-entry-level_132,Do you have a cover letter ready to attach?,yesno,FALSE,,,,,nonResume.applicationInformation.hasCoverLetter,132
+Freshers & Entry-Level,20,Application information,freshers-entry-level_133,Do you have a portfolio to attach or link?,yesno,FALSE,,,,,nonResume.applicationInformation.hasPortfolio,133
+Freshers & Entry-Level,20,Application information,freshers-entry-level_134,Do you have references you're able to share?,yesno,FALSE,,,,,nonResume.applicationInformation.hasReferences,134
+Freshers & Entry-Level,20,Application information,freshers-entry-level_135,Who would you list as your preferred reference?,text,FALSE,,freshers-entry-level_134,YES,,nonResume.applicationInformation.preferredReference,135
+Freshers & Entry-Level,20,Application information,freshers-entry-level_136,What company are they associated with?,text,FALSE,,freshers-entry-level_134,YES,,nonResume.applicationInformation.referenceCompany,136
+Freshers & Entry-Level,20,Application information,freshers-entry-level_137,What's the best way to contact them?,text,FALSE,,freshers-entry-level_134,YES,,nonResume.applicationInformation.referenceContact,137
+Freshers & Entry-Level,20,Application information,freshers-entry-level_138,How did you typically hear about roles like this?,text,FALSE,,,,"e.g. referral, LinkedIn, job board.",nonResume.applicationInformation.opportunitySource,138
+Freshers & Entry-Level,20,Application information,freshers-entry-level_139,How would you summarize yourself in one line for an application form?,text,FALSE,,,,,nonResume.applicationInformation.standardSummary,139
+Freshers & Entry-Level,20,Application information,freshers-entry-level_140,"How would you answer ""Tell me about yourself"" in a couple of sentences?",textarea,FALSE,,,,,nonResume.applicationInformation.standardTellMeAboutYourself,140
+Freshers & Entry-Level,21,Application automation,freshers-entry-level_141,For automated applications: what job titles should we search for?,text,FALSE,,,,,nonResume.automationInformation.titles,141
+Freshers & Entry-Level,21,Application automation,freshers-entry-level_142,Any alternative titles to search for as well?,text,FALSE,,,,,nonResume.automationInformation.alternativeTitles,142
+Freshers & Entry-Level,21,Application automation,freshers-entry-level_143,Any priority companies to target first?,text,FALSE,,,,,nonResume.automationInformation.priorityCompanies,143
+Freshers & Entry-Level,21,Application automation,freshers-entry-level_144,Any companies or industries to avoid entirely?,text,FALSE,,,,,nonResume.automationInformation.avoidedCompaniesOrIndustries,144
+Freshers & Entry-Level,21,Application automation,freshers-entry-level_145,What locations should automated searches focus on?,text,FALSE,,,,,nonResume.automationInformation.locations,145
+Freshers & Entry-Level,21,Application automation,freshers-entry-level_146,What's the minimum salary automated applications should filter for?,text,FALSE,,,,,nonResume.automationInformation.minimumSalary,146
+Freshers & Entry-Level,21,Application automation,freshers-entry-level_147,What employment types and arrangements should be included?,text,FALSE,,,,"e.g. full-time remote, contract hybrid.",nonResume.automationInformation.employmentTypesAndArrangements,147
+Freshers & Entry-Level,21,Application automation,freshers-entry-level_148,How many years of experience should be reflected in applications?,number,FALSE,,,,,nonResume.automationInformation.experienceYears,148
+Freshers & Entry-Level,21,Application automation,freshers-entry-level_149,Why are you interested in these kinds of roles?,textarea,FALSE,,,,,nonResume.automationInformation.whyInterested,149
+Freshers & Entry-Level,21,Application automation,freshers-entry-level_150,Why should an employer hire you for these roles?,textarea,FALSE,,,,,nonResume.automationInformation.whyHire,150
+Freshers & Entry-Level,22,Additional application information,freshers-entry-level_151,What's your date of birth? (only if a specific application requires it),date,FALSE,,,,,nonResume.applicationOnlyInformation.dateOfBirth,151
+Freshers & Entry-Level,22,Additional application information,freshers-entry-level_152,What's your nationality? (only if a specific application requires it),text,FALSE,,,,,nonResume.applicationOnlyInformation.nationality,152
+Freshers & Entry-Level,22,Additional application information,freshers-entry-level_153,Do you have a document proving your work authorization?,text,FALSE,,,,,nonResume.applicationOnlyInformation.workAuthorizationDocument,153
+Freshers & Entry-Level,22,Additional application information,freshers-entry-level_154,Have you previously worked for this company?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.previouslyWorkedForCompany,154
+Freshers & Entry-Level,22,Additional application information,freshers-entry-level_155,Have you previously applied to this company?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.previouslyApplied,155
+Freshers & Entry-Level,22,Additional application information,freshers-entry-level_156,Are you subject to any employment restriction (e.g. non-compete)?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.employmentRestriction,156
+Freshers & Entry-Level,22,Additional application information,freshers-entry-level_157,Do you need any accommodation for an interview?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.interviewAccommodation,157
+Freshers & Entry-Level,22,Additional application information,freshers-entry-level_158,Do you need any accommodation in the workplace?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.workplaceAccommodation,158
+Freshers & Entry-Level,22,Additional application information,freshers-entry-level_159,Anything else you'd like included in applications?,text,FALSE,,,,,nonResume.applicationOnlyInformation.other,159
+Freshers & Entry-Level,22,Additional application information,freshers-entry-level_160,Do you confirm the information you've provided is accurate?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.confirmation,160
+Experienced Professionals,1,Contact details,experienced-professionals_1,What is your full name?,text,TRUE,,,,Your legal first and last name.,contact.fullName,1
+Experienced Professionals,1,Contact details,experienced-professionals_2,How should your name appear on your resume?,text,FALSE,,,,Usually the same as above — change it if you go by something different professionally.,contact.resumeName,2
+Experienced Professionals,1,Contact details,experienced-professionals_3,What email should employers contact you on?,email,TRUE,,,,"Use a clean, professional address.",contact.email,3
+Experienced Professionals,1,Contact details,experienced-professionals_4,What phone number should employers use to reach you?,phone,TRUE,,,,Include your country code if you're applying internationally.,contact.phone,4
+Experienced Professionals,1,Contact details,experienced-professionals_5,What city and state/country are you based in?,text,TRUE,,,,"e.g. Austin, TX or Manchester, UK.",contact.location,5
+Experienced Professionals,1,Contact details,experienced-professionals_6,What's your LinkedIn profile URL?,url,FALSE,,,,,contact.linkedinUrl,6
+Experienced Professionals,1,Contact details,experienced-professionals_7,"Do you have a portfolio, personal website, or GitHub to share?",url,FALSE,,,,"Paste the link — especially useful if you have code, writing, or design samples to show.",contact.portfolioUrl,7
+Experienced Professionals,2,Professional identity,experienced-professionals_8,What role are you targeting?,text,TRUE,,,,The specific job title you want your resume to be built around.,professionalIdentity.targetRole,8
+Experienced Professionals,2,Professional identity,experienced-professionals_9,Is there a second/alternative role title you'd also consider?,text,FALSE,,,,Optional — helps if you're open to more than one path.,professionalIdentity.alternativeRole,9
+Experienced Professionals,2,Professional identity,experienced-professionals_10,"In one line, how would you describe yourself professionally?",text,FALSE,,,,"A short headline that sits under your name, e.g. ""Data-driven Marketing Analyst | 3 yrs in SaaS"".",professionalIdentity.headline,10
+Experienced Professionals,2,Professional identity,experienced-professionals_52,"What's the work you're proudest of, or your strongest skill area?",textarea,FALSE,,,,,professionalIdentity.strongestWork,11
+Experienced Professionals,2,Professional identity,experienced-professionals_53,What 3-4 qualities or strengths best describe how you work?,text,FALSE,,,,"e.g. detail-oriented, fast learner, calm under pressure.",professionalIdentity.qualities[],12
+Experienced Professionals,2,Professional identity,experienced-professionals_54,What's the next step you're aiming for in your career?,text,FALSE,,,,,professionalIdentity.nextRole,13
+Experienced Professionals,2,Professional identity,experienced-professionals_55,What industries or types of companies interest you most?,text,FALSE,,,,,professionalIdentity.industries,14
+Experienced Professionals,2,Professional identity,experienced-professionals_56,What kind of problems or projects do you enjoy working on?,text,FALSE,,,,,professionalIdentity.preferredProblems,15
+Experienced Professionals,2,Professional identity,experienced-professionals_57,What sets you apart from other candidates for this kind of role?,text,FALSE,,,,,professionalIdentity.differentiator,16
+Experienced Professionals,2,Professional identity,experienced-professionals_58,What value or impact have you created in past roles or projects?,textarea,FALSE,,,,,professionalIdentity.valueCreated,17
+Experienced Professionals,2,Professional identity,experienced-professionals_59,How would you describe the direction your career is heading?,text,FALSE,,,,,professionalIdentity.careerDirection,18
+Experienced Professionals,2,Professional identity,experienced-professionals_60,What's the one thing you want an employer to take away about you?,text,FALSE,,,,,professionalIdentity.employerTakeaway,19
+Experienced Professionals,3,Professional summary,experienced-professionals_51,Write a short professional summary in your own words.,textarea,TRUE,,,,"A few sentences on your background, strengths, and what you're looking for next. We'll help tighten this up.",summary,20
+Experienced Professionals,4,Experience,experienced-professionals_11,"Do you have work experience (a job, internship, or similar) to add?",yesno,TRUE,,,,,experience[],21
+Experienced Professionals,4,Experience,experienced-professionals_12,What's your job title?,text,TRUE,,experienced-professionals_11,YES,,experience[].title,22
+Experienced Professionals,4,Experience,experienced-professionals_13,What company or organization is this?,text,TRUE,,experienced-professionals_11,YES,,experience[].employer,23
+Experienced Professionals,4,Experience,experienced-professionals_14,Where is/was this role based?,text,FALSE,,experienced-professionals_11,YES,"City and state/country, or ""Remote"".",experience[].location,24
+Experienced Professionals,4,Experience,experienced-professionals_15,When did you start?,date,TRUE,,experienced-professionals_11,YES,,experience[].startDate,25
+Experienced Professionals,4,Experience,experienced-professionals_16,When did this role end? Leave blank if it's current.,date,FALSE,,experienced-professionals_11,YES,,experience[].endDate,26
+Experienced Professionals,4,Experience,experienced-professionals_17,What did you actually do in this role?,textarea,TRUE,,experienced-professionals_11,YES,A few bullet points of your main responsibilities.,experience[].responsibilities[],27
+Experienced Professionals,4,Experience,experienced-professionals_18,What are you most proud of achieving in this role?,textarea,FALSE,,experienced-professionals_11,YES,"Focus on outcomes, not just tasks.",experience[].achievements[],28
+Experienced Professionals,4,Experience,experienced-professionals_19,What measurable results did you deliver?,textarea,FALSE,,experienced-professionals_11,YES,"Numbers, percentages, or concrete outcomes if you have them.",experience[].results[],29
+Experienced Professionals,4,Experience,experienced-professionals_20,"What tools, software, or technologies did you use?",text,FALSE,,experienced-professionals_11,YES,,experience[].tools[],30
+Experienced Professionals,4,Experience,experienced-professionals_21,Do you have a previous (earlier) role to add as well?,yesno,FALSE,,,,,experience[],31
+Experienced Professionals,4,Experience,experienced-professionals_22,What company or organization was this?,text,FALSE,,experienced-professionals_21,YES,,experience[].employer,32
+Experienced Professionals,4,Experience,experienced-professionals_23,What was your job title?,text,FALSE,,experienced-professionals_21,YES,,experience[].title,33
+Experienced Professionals,4,Experience,experienced-professionals_24,Where was this role based?,text,FALSE,,experienced-professionals_21,YES,,experience[].location,34
+Experienced Professionals,4,Experience,experienced-professionals_25,What were the start and end dates for this role?,text,FALSE,,experienced-professionals_21,YES,e.g. Jan 2019 – Mar 2021.,experience[].sourceDetails,35
+Experienced Professionals,4,Experience,experienced-professionals_26,What did you do in this role?,textarea,FALSE,,experienced-professionals_21,YES,,experience[].responsibilities[],36
+Experienced Professionals,4,Experience,experienced-professionals_27,What are you most proud of achieving here?,textarea,FALSE,,experienced-professionals_21,YES,,experience[].achievements[],37
+Experienced Professionals,4,Experience,experienced-professionals_28,What measurable results did you deliver?,textarea,FALSE,,experienced-professionals_21,YES,,experience[].results[],38
+Experienced Professionals,4,Experience,experienced-professionals_29,"What tools, software, or technologies did you use?",text,FALSE,,experienced-professionals_21,YES,,experience[].tools[],39
+Experienced Professionals,4,Experience,experienced-professionals_30,Do you have another (third) role to add?,yesno,FALSE,,experienced-professionals_21,YES,,experience[],40
+Experienced Professionals,4,Experience,experienced-professionals_61,Do you want to add this additional role's details?,yesno,FALSE,,,,,experience[],41
+Experienced Professionals,4,Experience,experienced-professionals_62,"What company, dates, and title was this?",text,FALSE,,experienced-professionals_61,YES,"One line is fine, e.g. ""Analyst, Acme Co, 2016–2018"".",experience[].sourceDetails,42
+Experienced Professionals,4,Experience,experienced-professionals_63,What did you do in this role?,textarea,FALSE,,experienced-professionals_61,YES,,experience[].responsibilities[],43
+Experienced Professionals,4,Experience,experienced-professionals_64,What are you most proud of achieving here?,textarea,FALSE,,experienced-professionals_61,YES,,experience[].achievements[],44
+Experienced Professionals,4,Experience,experienced-professionals_65,What measurable results did you deliver?,textarea,FALSE,,experienced-professionals_61,YES,,experience[].results[],45
+Experienced Professionals,4,Experience,experienced-professionals_66,What problems did you solve in this role?,textarea,FALSE,,experienced-professionals_61,YES,,experience[].problemsSolved[],46
+Experienced Professionals,4,Experience,experienced-professionals_67,Did you lead or manage anyone in this role?,yesno,FALSE,,experienced-professionals_61,YES,,experience[].leadershipScope,47
+Experienced Professionals,4,Experience,experienced-professionals_68,"What tools, software, or technologies did you use?",text,FALSE,,experienced-professionals_61,YES,,experience[].tools[],48
+Experienced Professionals,4,Experience,experienced-professionals_69,"Why did you leave, or what prompted the move? (optional)",text,FALSE,,experienced-professionals_61,YES,Only include this if it's relevant — you can leave it blank.,experience[].departureContext,49
+Experienced Professionals,5,Skills,experienced-professionals_41,What are your strongest professional or soft skills?,textarea,FALSE,,,,"e.g. communication, leadership, problem-solving — comma-separated.",skills.professional[],50
+Experienced Professionals,5,Skills,experienced-professionals_42,What tools or software are you comfortable using?,textarea,FALSE,,,,,skills.tools[],51
+Experienced Professionals,5,Skills,experienced-professionals_81,What technical skills do you have?,textarea,FALSE,,,,"Languages, frameworks, platforms — whatever applies to your field.",skills.technical[],52
+Experienced Professionals,5,Skills,experienced-professionals_82,What business or domain-specific skills do you have?,text,FALSE,,,,,skills.businessAndDomain[],53
+Experienced Professionals,5,Skills,experienced-professionals_83,What analytical skills do you bring?,text,FALSE,,,,,skills.analytical[],54
+Experienced Professionals,5,Skills,experienced-professionals_84,How would you describe your communication and leadership skills?,text,FALSE,,,,,skills.communicationAndLeadership[],55
+Experienced Professionals,5,Skills,experienced-professionals_85,Any additional tools you're proficient in?,text,FALSE,,,,,skills.tools[],56
+Experienced Professionals,5,Skills,experienced-professionals_86,What programming languages or technical systems do you know?,text,FALSE,,,,,skills.programmingAndSystems[],57
+Experienced Professionals,5,Skills,experienced-professionals_89,What's the skill you're strongest at?,text,FALSE,,,,,skills.strongest[],58
+Experienced Professionals,5,Skills,experienced-professionals_90,What's a skill you're actively developing?,text,FALSE,,,,,skills.improving[],59
+Experienced Professionals,6,Education,experienced-professionals_31,What degree or qualification did you earn (or are working toward)?,text,TRUE,,,,,education[].qualification,60
+Experienced Professionals,6,Education,experienced-professionals_32,What did you study?,text,FALSE,,,,Your major or field of study.,education[].subject,61
+Experienced Professionals,6,Education,experienced-professionals_33,"What school, college, or university is this?",text,TRUE,,,,,education[].institution,62
+Experienced Professionals,6,Education,experienced-professionals_34,Where is this institution located?,text,FALSE,,,,,education[].location,63
+Experienced Professionals,6,Education,experienced-professionals_35,When did you start?,date,FALSE,,,,,education[].startDate,64
+Experienced Professionals,6,Education,experienced-professionals_36,When did you graduate (or expect to)?,date,TRUE,,,,,education[].endDate,65
+Experienced Professionals,6,Education,experienced-professionals_37,What was your GPA or final result? (optional),number,FALSE,,,,,education[].result,66
+Experienced Professionals,6,Education,experienced-professionals_38,"Do you have academic honors, distinctions, or a notable GPA to mention?",yesno,FALSE,,,,,education[].honours,67
+Experienced Professionals,6,Education,experienced-professionals_39,Do you have a second degree or qualification to add?,yesno,FALSE,,,,,education[],68
+Experienced Professionals,6,Education,experienced-professionals_40,"Enter the degree, institution, and dates for your second qualification.",text,FALSE,,experienced-professionals_39,YES,,education[].details[],69
+Experienced Professionals,7,Projects,experienced-professionals_43,Do you have a project you'd like to include?,yesno,FALSE,,,,,projects[],70
+Experienced Professionals,7,Projects,experienced-professionals_44,"What's the project called, and what was it about?",text,TRUE,,experienced-professionals_43,YES,,projects[].name,71
+Experienced Professionals,7,Projects,experienced-professionals_45,What did you personally build or contribute?,textarea,TRUE,,experienced-professionals_43,YES,,projects[].contribution[],72
+Experienced Professionals,7,Projects,experienced-professionals_46,What tools or technologies did you use?,text,FALSE,,experienced-professionals_43,YES,,projects[].tools[],73
+Experienced Professionals,7,Projects,experienced-professionals_47,What was the result or impact?,text,FALSE,,experienced-professionals_43,YES,,projects[].result,74
+Experienced Professionals,7,Projects,experienced-professionals_48,Do you have another project to add?,yesno,FALSE,,experienced-professionals_43,YES,,projects[],75
+Experienced Professionals,7,Projects,experienced-professionals_91,Would you like to add another project?,yesno,FALSE,,,,,projects[],76
+Experienced Professionals,7,Projects,experienced-professionals_92,What's this project called?,text,FALSE,,experienced-professionals_91,YES,,projects[].name,77
+Experienced Professionals,7,Projects,experienced-professionals_93,What was the project about?,text,FALSE,,experienced-professionals_91,YES,,projects[].purpose,78
+Experienced Professionals,7,Projects,experienced-professionals_94,What was your role on this project?,text,FALSE,,experienced-professionals_91,YES,,projects[].role,79
+Experienced Professionals,7,Projects,experienced-professionals_95,What did you personally build or contribute?,textarea,FALSE,,experienced-professionals_91,YES,,projects[].contribution[],80
+Experienced Professionals,7,Projects,experienced-professionals_96,What tools or technologies did you use?,text,FALSE,,experienced-professionals_91,YES,,projects[].tools[],81
+Experienced Professionals,7,Projects,experienced-professionals_97,What was the result or impact?,text,FALSE,,experienced-professionals_91,YES,,projects[].result,82
+Experienced Professionals,7,Projects,experienced-professionals_98,Who was this project for?,text,FALSE,,experienced-professionals_91,YES,"e.g. a client, your school, a hackathon, personal use.",projects[].audience,83
+Experienced Professionals,7,Projects,experienced-professionals_99,"Is there a link to this project (GitHub, live site, etc.)?",url,FALSE,,experienced-professionals_91,YES,,projects[].url,84
+Experienced Professionals,7,Projects,experienced-professionals_100,Anything else worth noting about this project?,text,FALSE,,experienced-professionals_91,YES,,projects[].details[],85
+Experienced Professionals,8,Certifications,experienced-professionals_71,Do you have any certifications or licenses to add?,yesno,FALSE,,,,,certifications[],86
+Experienced Professionals,8,Certifications,experienced-professionals_72,What's the certification called?,text,TRUE,,experienced-professionals_71,YES,,certifications[].name,87
+Experienced Professionals,8,Certifications,experienced-professionals_73,Who issued it?,text,TRUE,,experienced-professionals_71,YES,,certifications[].issuer,88
+Experienced Professionals,8,Certifications,experienced-professionals_74,When did you obtain it?,date,FALSE,,experienced-professionals_71,YES,,certifications[].obtainedDate,89
+Experienced Professionals,8,Certifications,experienced-professionals_75,"Does it expire? If so, when?",date,FALSE,,experienced-professionals_71,YES,,certifications[].expiryDate,90
+Experienced Professionals,8,Certifications,experienced-professionals_76,Do you have a credential ID or number? (optional),text,FALSE,,experienced-professionals_71,YES,,certifications[].credentialNumber,91
+Experienced Professionals,8,Certifications,experienced-professionals_77,Is this certification still active?,yesno,FALSE,,experienced-professionals_71,YES,,certifications[].active,92
+Experienced Professionals,8,Certifications,experienced-professionals_79,Do you have another certification to add?,yesno,FALSE,,experienced-professionals_71,YES,,certifications[],93
+Experienced Professionals,8,Certifications,experienced-professionals_80,How is this certification relevant to the role you want?,text,FALSE,,experienced-professionals_71,YES,,certifications[].details[],94
+Experienced Professionals,9,Achievements,experienced-professionals_49,Have you won any awards or achievements worth mentioning?,yesno,FALSE,,,,,achievements[],95
+Experienced Professionals,9,Achievements,experienced-professionals_50,What was the award or achievement?,text,FALSE,,experienced-professionals_49,YES,,achievements[].achievement,96
+Experienced Professionals,9,Achievements,experienced-professionals_101,Do you have another achievement to add?,yesno,FALSE,,,,,achievements[],97
+Experienced Professionals,9,Achievements,experienced-professionals_102,What was the achievement?,text,FALSE,,experienced-professionals_101,YES,,achievements[].achievement,98
+Experienced Professionals,9,Achievements,experienced-professionals_103,"Who recognized it, and when?",text,FALSE,,experienced-professionals_101,YES,,achievements[].issuer,99
+Experienced Professionals,9,Achievements,experienced-professionals_104,What was the result or significance of this achievement?,text,FALSE,,experienced-professionals_101,YES,,achievements[].result,100
+Experienced Professionals,10,Additional professional information,experienced-professionals_70,Anything else about your work history worth mentioning?,yesno,FALSE,,,,"Optional — freelance gigs, short contracts, career breaks, etc.",additionalProfessionalInformation.otherExperience,101
+Experienced Professionals,10,Additional professional information,experienced-professionals_78,Any relevant training or coursework to mention?,yesno,FALSE,,experienced-professionals_71,YES,,additionalProfessionalInformation.training,102
+Experienced Professionals,10,Additional professional information,experienced-professionals_110,Anything else worth adding to your resume?,text,FALSE,,,,Optional — anything that didn't fit above.,additionalProfessionalInformation.additionalAchievements,103
+Experienced Professionals,11,Publications,experienced-professionals_105,Do you have any publications to include?,yesno,FALSE,,,,,publications[],104
+Experienced Professionals,11,Publications,experienced-professionals_106,"What did you publish, where, and when?",text,FALSE,,experienced-professionals_105,YES,,publications[].title,105
+Experienced Professionals,12,Leadership,experienced-professionals_107,Do you have leadership or volunteering experience to add?,yesno,FALSE,,,,,leadershipVolunteering[],106
+Experienced Professionals,12,Leadership,experienced-professionals_108,"What was the role, organization, and what did you contribute?",textarea,FALSE,,experienced-professionals_107,YES,,leadershipVolunteering[].role,107
+Experienced Professionals,13,Volunteering,experienced-professionals_109,Is there volunteer work you'd like to include separately?,yesno,FALSE,,,,,leadershipVolunteering[],108
+Experienced Professionals,14,Languages,experienced-professionals_87,What languages are you proficient in?,text,FALSE,,,,,languages[].language,109
+Experienced Professionals,14,Languages,experienced-professionals_88,How would you rate your proficiency in each?,text,FALSE,,,,"e.g. Fluent, Conversational, Basic.",languages[].proficiency,110
+Experienced Professionals,15,Job preferences,experienced-professionals_111,What job titles are you interested in?,text,TRUE,,,,,nonResume.jobPreferences.titles,111
+Experienced Professionals,15,Job preferences,experienced-professionals_112,Any alternative job titles you'd also consider?,text,FALSE,,,,,nonResume.jobPreferences.alternativeTitles,112
+Experienced Professionals,15,Job preferences,experienced-professionals_113,Which industries are you interested in?,text,FALSE,,,,,nonResume.jobPreferences.industries,113
+Experienced Professionals,15,Job preferences,experienced-professionals_114,Are there specific companies you'd love to work for?,text,FALSE,,,,,nonResume.jobPreferences.priorityCompanies,114
+Experienced Professionals,15,Job preferences,experienced-professionals_115,Are there companies or types of roles you'd like to avoid?,text,FALSE,,,,,nonResume.jobPreferences.avoidedCompaniesOrRoles,115
+Experienced Professionals,15,Job preferences,experienced-professionals_119,What employment type(s) are you looking for?,multiselect,FALSE,Full-time|Part-time|Internship|Contract|Freelance,,,,nonResume.jobPreferences.employmentTypes,116
+Experienced Professionals,16,Location preferences,experienced-professionals_116,What locations are you open to working in?,text,TRUE,,,,,nonResume.locationPreferences.locations,117
+Experienced Professionals,16,Location preferences,experienced-professionals_117,Are you open to relocating?,yesno,FALSE,,,,,nonResume.locationPreferences.relocate,118
+Experienced Professionals,16,Location preferences,experienced-professionals_118,What's your preferred work arrangement?,dropdown,FALSE,Remote|Hybrid|On-site|Any,,,,nonResume.locationPreferences.workArrangement,119
+Experienced Professionals,17,Salary preferences,experienced-professionals_120,What's your minimum expected salary or rate? (optional),text,FALSE,,,,"You can list it as annual, hourly, or per-project.",nonResume.salaryPreferences.minimum,120
+Experienced Professionals,18,Availability,experienced-professionals_121,When can you start?,date,FALSE,,,,,nonResume.availability.startDate,121
+Experienced Professionals,18,Availability,experienced-professionals_122,What's your notice period or expected availability?,text,FALSE,,,,"e.g. Immediately available, 2 weeks, 30 days.",nonResume.availability.noticePeriod,122
+Experienced Professionals,18,Availability,experienced-professionals_127,Are you willing to travel for work?,yesno,FALSE,,,,,nonResume.availability.travel,123
+Experienced Professionals,18,Availability,experienced-professionals_130,Anything else about your availability worth noting?,text,FALSE,,,,,nonResume.availability.additional,124
+Experienced Professionals,19,Work authorization,experienced-professionals_123,Which country/countries are you authorized to work in?,text,TRUE,,,,,nonResume.workAuthorization.countries,125
+Experienced Professionals,19,Work authorization,experienced-professionals_124,Will you require visa or work sponsorship?,yesno,FALSE,,,,,nonResume.workAuthorization.sponsorship,126
+Experienced Professionals,19,Work authorization,experienced-professionals_125,What's your current work authorization status?,dropdown,FALSE,Citizen|Permanent Resident|Work Visa|Student Visa (OPT/CPT)|Requires Sponsorship,,,,nonResume.workAuthorization.status,127
+Experienced Professionals,19,Work authorization,experienced-professionals_126,Does your work authorization have an expiry date? (optional),date,FALSE,,,,,nonResume.workAuthorization.expiry,128
+Experienced Professionals,19,Work authorization,experienced-professionals_128,Do you have any work restrictions we should know about?,yesno,FALSE,,,,,nonResume.workAuthorization.restrictions,129
+Experienced Professionals,19,Work authorization,experienced-professionals_129,Can your work authorization be verified if asked?,yesno,FALSE,,,,,nonResume.workAuthorization.verification,130
+Experienced Professionals,20,Application information,experienced-professionals_131,Do you have a resume file ready to attach?,yesno,FALSE,,,,,nonResume.applicationInformation.hasResume,131
+Experienced Professionals,20,Application information,experienced-professionals_132,Do you have a cover letter ready to attach?,yesno,FALSE,,,,,nonResume.applicationInformation.hasCoverLetter,132
+Experienced Professionals,20,Application information,experienced-professionals_133,Do you have a portfolio to attach or link?,yesno,FALSE,,,,,nonResume.applicationInformation.hasPortfolio,133
+Experienced Professionals,20,Application information,experienced-professionals_134,Do you have references you're able to share?,yesno,FALSE,,,,,nonResume.applicationInformation.hasReferences,134
+Experienced Professionals,20,Application information,experienced-professionals_135,Who would you list as your preferred reference?,text,FALSE,,experienced-professionals_134,YES,,nonResume.applicationInformation.preferredReference,135
+Experienced Professionals,20,Application information,experienced-professionals_136,What company are they associated with?,text,FALSE,,experienced-professionals_134,YES,,nonResume.applicationInformation.referenceCompany,136
+Experienced Professionals,20,Application information,experienced-professionals_137,What's the best way to contact them?,text,FALSE,,experienced-professionals_134,YES,,nonResume.applicationInformation.referenceContact,137
+Experienced Professionals,20,Application information,experienced-professionals_138,How did you typically hear about roles like this?,text,FALSE,,,,"e.g. referral, LinkedIn, job board.",nonResume.applicationInformation.opportunitySource,138
+Experienced Professionals,20,Application information,experienced-professionals_139,How would you summarize yourself in one line for an application form?,text,FALSE,,,,,nonResume.applicationInformation.standardSummary,139
+Experienced Professionals,20,Application information,experienced-professionals_140,"How would you answer ""Tell me about yourself"" in a couple of sentences?",textarea,FALSE,,,,,nonResume.applicationInformation.standardTellMeAboutYourself,140
+Experienced Professionals,21,Application automation,experienced-professionals_141,For automated applications: what job titles should we search for?,text,FALSE,,,,,nonResume.automationInformation.titles,141
+Experienced Professionals,21,Application automation,experienced-professionals_142,Any alternative titles to search for as well?,text,FALSE,,,,,nonResume.automationInformation.alternativeTitles,142
+Experienced Professionals,21,Application automation,experienced-professionals_143,Any priority companies to target first?,text,FALSE,,,,,nonResume.automationInformation.priorityCompanies,143
+Experienced Professionals,21,Application automation,experienced-professionals_144,Any companies or industries to avoid entirely?,text,FALSE,,,,,nonResume.automationInformation.avoidedCompaniesOrIndustries,144
+Experienced Professionals,21,Application automation,experienced-professionals_145,What locations should automated searches focus on?,text,FALSE,,,,,nonResume.automationInformation.locations,145
+Experienced Professionals,21,Application automation,experienced-professionals_146,What's the minimum salary automated applications should filter for?,text,FALSE,,,,,nonResume.automationInformation.minimumSalary,146
+Experienced Professionals,21,Application automation,experienced-professionals_147,What employment types and arrangements should be included?,text,FALSE,,,,"e.g. full-time remote, contract hybrid.",nonResume.automationInformation.employmentTypesAndArrangements,147
+Experienced Professionals,21,Application automation,experienced-professionals_148,How many years of experience should be reflected in applications?,number,FALSE,,,,,nonResume.automationInformation.experienceYears,148
+Experienced Professionals,21,Application automation,experienced-professionals_149,Why are you interested in these kinds of roles?,textarea,FALSE,,,,,nonResume.automationInformation.whyInterested,149
+Experienced Professionals,21,Application automation,experienced-professionals_150,Why should an employer hire you for these roles?,textarea,FALSE,,,,,nonResume.automationInformation.whyHire,150
+Experienced Professionals,22,Additional application information,experienced-professionals_151,What's your date of birth? (only if a specific application requires it),date,FALSE,,,,,nonResume.applicationOnlyInformation.dateOfBirth,151
+Experienced Professionals,22,Additional application information,experienced-professionals_152,What's your nationality? (only if a specific application requires it),text,FALSE,,,,,nonResume.applicationOnlyInformation.nationality,152
+Experienced Professionals,22,Additional application information,experienced-professionals_153,Do you have a document proving your work authorization?,text,FALSE,,,,,nonResume.applicationOnlyInformation.workAuthorizationDocument,153
+Experienced Professionals,22,Additional application information,experienced-professionals_154,Have you previously worked for this company?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.previouslyWorkedForCompany,154
+Experienced Professionals,22,Additional application information,experienced-professionals_155,Have you previously applied to this company?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.previouslyApplied,155
+Experienced Professionals,22,Additional application information,experienced-professionals_156,Are you subject to any employment restriction (e.g. non-compete)?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.employmentRestriction,156
+Experienced Professionals,22,Additional application information,experienced-professionals_157,Do you need any accommodation for an interview?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.interviewAccommodation,157
+Experienced Professionals,22,Additional application information,experienced-professionals_158,Do you need any accommodation in the workplace?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.workplaceAccommodation,158
+Experienced Professionals,22,Additional application information,experienced-professionals_159,Anything else you'd like included in applications?,text,FALSE,,,,,nonResume.applicationOnlyInformation.other,159
+Experienced Professionals,22,Additional application information,experienced-professionals_160,Do you confirm the information you've provided is accurate?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.confirmation,160
+Career Switchers & Returners,1,Contact details,career-switchers-returners_1,What is your full name?,text,TRUE,,,,Your legal first and last name.,contact.fullName,1
+Career Switchers & Returners,1,Contact details,career-switchers-returners_2,How should your name appear on your resume?,text,FALSE,,,,Usually the same as above — change it if you go by something different professionally.,contact.resumeName,2
+Career Switchers & Returners,1,Contact details,career-switchers-returners_3,What email should employers contact you on?,email,TRUE,,,,"Use a clean, professional address.",contact.email,3
+Career Switchers & Returners,1,Contact details,career-switchers-returners_4,What phone number should employers use to reach you?,phone,TRUE,,,,Include your country code if you're applying internationally.,contact.phone,4
+Career Switchers & Returners,1,Contact details,career-switchers-returners_5,What city and state/country are you based in?,text,TRUE,,,,"e.g. Austin, TX or Manchester, UK.",contact.location,5
+Career Switchers & Returners,1,Contact details,career-switchers-returners_6,What's your LinkedIn profile URL?,url,FALSE,,,,,contact.linkedinUrl,6
+Career Switchers & Returners,1,Contact details,career-switchers-returners_7,"Do you have a portfolio, personal website, or GitHub to share?",url,FALSE,,,,"Paste the link — especially useful if you have code, writing, or design samples to show.",contact.portfolioUrl,7
+Career Switchers & Returners,2,Professional identity,career-switchers-returners_8,What role are you targeting?,text,TRUE,,,,The specific job title you want your resume to be built around.,professionalIdentity.targetRole,8
+Career Switchers & Returners,2,Professional identity,career-switchers-returners_9,Is there a second/alternative role title you'd also consider?,text,FALSE,,,,Optional — helps if you're open to more than one path.,professionalIdentity.alternativeRole,9
+Career Switchers & Returners,2,Professional identity,career-switchers-returners_10,"In one line, how would you describe yourself professionally?",text,FALSE,,,,"A short headline that sits under your name, e.g. ""Data-driven Marketing Analyst | 3 yrs in SaaS"".",professionalIdentity.headline,10
+Career Switchers & Returners,2,Professional identity,career-switchers-returners_52,"What's the work you're proudest of, or your strongest skill area?",textarea,FALSE,,,,,professionalIdentity.strongestWork,11
+Career Switchers & Returners,2,Professional identity,career-switchers-returners_53,What 3-4 qualities or strengths best describe how you work?,text,FALSE,,,,"e.g. detail-oriented, fast learner, calm under pressure.",professionalIdentity.qualities[],12
+Career Switchers & Returners,2,Professional identity,career-switchers-returners_54,What's the next step you're aiming for in your career?,text,FALSE,,,,,professionalIdentity.nextRole,13
+Career Switchers & Returners,2,Professional identity,career-switchers-returners_55,What industries or types of companies interest you most?,text,FALSE,,,,,professionalIdentity.industries,14
+Career Switchers & Returners,2,Professional identity,career-switchers-returners_56,What kind of problems or projects do you enjoy working on?,text,FALSE,,,,,professionalIdentity.preferredProblems,15
+Career Switchers & Returners,2,Professional identity,career-switchers-returners_57,What sets you apart from other candidates for this kind of role?,text,FALSE,,,,,professionalIdentity.differentiator,16
+Career Switchers & Returners,2,Professional identity,career-switchers-returners_58,What value or impact have you created in past roles or projects?,textarea,FALSE,,,,,professionalIdentity.valueCreated,17
+Career Switchers & Returners,2,Professional identity,career-switchers-returners_59,How would you describe the direction your career is heading?,text,FALSE,,,,,professionalIdentity.careerDirection,18
+Career Switchers & Returners,2,Professional identity,career-switchers-returners_60,What's the one thing you want an employer to take away about you?,text,FALSE,,,,,professionalIdentity.employerTakeaway,19
+Career Switchers & Returners,3,Professional summary,career-switchers-returners_51,Write a short professional summary in your own words.,textarea,TRUE,,,,"A few sentences on your background, strengths, and what you're looking for next. We'll help tighten this up.",summary,20
+Career Switchers & Returners,4,Skills,career-switchers-returners_41,What are your strongest professional or soft skills?,textarea,FALSE,,,,"e.g. communication, leadership, problem-solving — comma-separated.",skills.professional[],21
+Career Switchers & Returners,4,Skills,career-switchers-returners_42,What tools or software are you comfortable using?,textarea,FALSE,,,,,skills.tools[],22
+Career Switchers & Returners,4,Skills,career-switchers-returners_81,What technical skills do you have?,textarea,FALSE,,,,"Languages, frameworks, platforms — whatever applies to your field.",skills.technical[],23
+Career Switchers & Returners,4,Skills,career-switchers-returners_82,What business or domain-specific skills do you have?,text,FALSE,,,,,skills.businessAndDomain[],24
+Career Switchers & Returners,4,Skills,career-switchers-returners_83,What analytical skills do you bring?,text,FALSE,,,,,skills.analytical[],25
+Career Switchers & Returners,4,Skills,career-switchers-returners_84,How would you describe your communication and leadership skills?,text,FALSE,,,,,skills.communicationAndLeadership[],26
+Career Switchers & Returners,4,Skills,career-switchers-returners_85,Any additional tools you're proficient in?,text,FALSE,,,,,skills.tools[],27
+Career Switchers & Returners,4,Skills,career-switchers-returners_86,What programming languages or technical systems do you know?,text,FALSE,,,,,skills.programmingAndSystems[],28
+Career Switchers & Returners,4,Skills,career-switchers-returners_89,What's the skill you're strongest at?,text,FALSE,,,,,skills.strongest[],29
+Career Switchers & Returners,4,Skills,career-switchers-returners_90,What's a skill you're actively developing?,text,FALSE,,,,,skills.improving[],30
+Career Switchers & Returners,5,Experience,career-switchers-returners_11,"Do you have work experience (a job, internship, or similar) to add?",yesno,TRUE,,,,,experience[],31
+Career Switchers & Returners,5,Experience,career-switchers-returners_12,What's your job title?,text,TRUE,,career-switchers-returners_11,YES,,experience[].title,32
+Career Switchers & Returners,5,Experience,career-switchers-returners_13,What company or organization is this?,text,TRUE,,career-switchers-returners_11,YES,,experience[].employer,33
+Career Switchers & Returners,5,Experience,career-switchers-returners_14,Where is/was this role based?,text,FALSE,,career-switchers-returners_11,YES,"City and state/country, or ""Remote"".",experience[].location,34
+Career Switchers & Returners,5,Experience,career-switchers-returners_15,When did you start?,date,TRUE,,career-switchers-returners_11,YES,,experience[].startDate,35
+Career Switchers & Returners,5,Experience,career-switchers-returners_16,When did this role end? Leave blank if it's current.,date,FALSE,,career-switchers-returners_11,YES,,experience[].endDate,36
+Career Switchers & Returners,5,Experience,career-switchers-returners_17,What did you actually do in this role?,textarea,TRUE,,career-switchers-returners_11,YES,A few bullet points of your main responsibilities.,experience[].responsibilities[],37
+Career Switchers & Returners,5,Experience,career-switchers-returners_18,What are you most proud of achieving in this role?,textarea,FALSE,,career-switchers-returners_11,YES,"Focus on outcomes, not just tasks.",experience[].achievements[],38
+Career Switchers & Returners,5,Experience,career-switchers-returners_19,What measurable results did you deliver?,textarea,FALSE,,career-switchers-returners_11,YES,"Numbers, percentages, or concrete outcomes if you have them.",experience[].results[],39
+Career Switchers & Returners,5,Experience,career-switchers-returners_20,"What tools, software, or technologies did you use?",text,FALSE,,career-switchers-returners_11,YES,,experience[].tools[],40
+Career Switchers & Returners,5,Experience,career-switchers-returners_21,Do you have a previous (earlier) role to add as well?,yesno,FALSE,,,,,experience[],41
+Career Switchers & Returners,5,Experience,career-switchers-returners_22,What company or organization was this?,text,FALSE,,career-switchers-returners_21,YES,,experience[].employer,42
+Career Switchers & Returners,5,Experience,career-switchers-returners_23,What was your job title?,text,FALSE,,career-switchers-returners_21,YES,,experience[].title,43
+Career Switchers & Returners,5,Experience,career-switchers-returners_24,Where was this role based?,text,FALSE,,career-switchers-returners_21,YES,,experience[].location,44
+Career Switchers & Returners,5,Experience,career-switchers-returners_25,What were the start and end dates for this role?,text,FALSE,,career-switchers-returners_21,YES,e.g. Jan 2019 – Mar 2021.,experience[].sourceDetails,45
+Career Switchers & Returners,5,Experience,career-switchers-returners_26,What did you do in this role?,textarea,FALSE,,career-switchers-returners_21,YES,,experience[].responsibilities[],46
+Career Switchers & Returners,5,Experience,career-switchers-returners_27,What are you most proud of achieving here?,textarea,FALSE,,career-switchers-returners_21,YES,,experience[].achievements[],47
+Career Switchers & Returners,5,Experience,career-switchers-returners_28,What measurable results did you deliver?,textarea,FALSE,,career-switchers-returners_21,YES,,experience[].results[],48
+Career Switchers & Returners,5,Experience,career-switchers-returners_29,"What tools, software, or technologies did you use?",text,FALSE,,career-switchers-returners_21,YES,,experience[].tools[],49
+Career Switchers & Returners,5,Experience,career-switchers-returners_30,Do you have another (third) role to add?,yesno,FALSE,,career-switchers-returners_21,YES,,experience[],50
+Career Switchers & Returners,5,Experience,career-switchers-returners_61,Do you want to add this additional role's details?,yesno,FALSE,,,,,experience[],51
+Career Switchers & Returners,5,Experience,career-switchers-returners_62,"What company, dates, and title was this?",text,FALSE,,career-switchers-returners_61,YES,"One line is fine, e.g. ""Analyst, Acme Co, 2016–2018"".",experience[].sourceDetails,52
+Career Switchers & Returners,5,Experience,career-switchers-returners_63,What did you do in this role?,textarea,FALSE,,career-switchers-returners_61,YES,,experience[].responsibilities[],53
+Career Switchers & Returners,5,Experience,career-switchers-returners_64,What are you most proud of achieving here?,textarea,FALSE,,career-switchers-returners_61,YES,,experience[].achievements[],54
+Career Switchers & Returners,5,Experience,career-switchers-returners_65,What measurable results did you deliver?,textarea,FALSE,,career-switchers-returners_61,YES,,experience[].results[],55
+Career Switchers & Returners,5,Experience,career-switchers-returners_66,What problems did you solve in this role?,textarea,FALSE,,career-switchers-returners_61,YES,,experience[].problemsSolved[],56
+Career Switchers & Returners,5,Experience,career-switchers-returners_67,Did you lead or manage anyone in this role?,yesno,FALSE,,career-switchers-returners_61,YES,,experience[].leadershipScope,57
+Career Switchers & Returners,5,Experience,career-switchers-returners_68,"What tools, software, or technologies did you use?",text,FALSE,,career-switchers-returners_61,YES,,experience[].tools[],58
+Career Switchers & Returners,5,Experience,career-switchers-returners_69,"Why did you leave, or what prompted the move? (optional)",text,FALSE,,career-switchers-returners_61,YES,Only include this if it's relevant — you can leave it blank.,experience[].departureContext,59
+Career Switchers & Returners,6,Education,career-switchers-returners_31,What degree or qualification did you earn (or are working toward)?,text,TRUE,,,,,education[].qualification,60
+Career Switchers & Returners,6,Education,career-switchers-returners_32,What did you study?,text,FALSE,,,,Your major or field of study.,education[].subject,61
+Career Switchers & Returners,6,Education,career-switchers-returners_33,"What school, college, or university is this?",text,TRUE,,,,,education[].institution,62
+Career Switchers & Returners,6,Education,career-switchers-returners_34,Where is this institution located?,text,FALSE,,,,,education[].location,63
+Career Switchers & Returners,6,Education,career-switchers-returners_35,When did you start?,date,FALSE,,,,,education[].startDate,64
+Career Switchers & Returners,6,Education,career-switchers-returners_36,When did you graduate (or expect to)?,date,TRUE,,,,,education[].endDate,65
+Career Switchers & Returners,6,Education,career-switchers-returners_37,What was your GPA or final result? (optional),number,FALSE,,,,,education[].result,66
+Career Switchers & Returners,6,Education,career-switchers-returners_38,"Do you have academic honors, distinctions, or a notable GPA to mention?",yesno,FALSE,,,,,education[].honours,67
+Career Switchers & Returners,6,Education,career-switchers-returners_39,Do you have a second degree or qualification to add?,yesno,FALSE,,,,,education[],68
+Career Switchers & Returners,6,Education,career-switchers-returners_40,"Enter the degree, institution, and dates for your second qualification.",text,FALSE,,career-switchers-returners_39,YES,,education[].details[],69
+Career Switchers & Returners,7,Projects,career-switchers-returners_43,Do you have a project you'd like to include?,yesno,FALSE,,,,,projects[],70
+Career Switchers & Returners,7,Projects,career-switchers-returners_44,"What's the project called, and what was it about?",text,TRUE,,career-switchers-returners_43,YES,,projects[].name,71
+Career Switchers & Returners,7,Projects,career-switchers-returners_45,What did you personally build or contribute?,textarea,TRUE,,career-switchers-returners_43,YES,,projects[].contribution[],72
+Career Switchers & Returners,7,Projects,career-switchers-returners_46,What tools or technologies did you use?,text,FALSE,,career-switchers-returners_43,YES,,projects[].tools[],73
+Career Switchers & Returners,7,Projects,career-switchers-returners_47,What was the result or impact?,text,FALSE,,career-switchers-returners_43,YES,,projects[].result,74
+Career Switchers & Returners,7,Projects,career-switchers-returners_48,Do you have another project to add?,yesno,FALSE,,career-switchers-returners_43,YES,,projects[],75
+Career Switchers & Returners,7,Projects,career-switchers-returners_91,Would you like to add another project?,yesno,FALSE,,,,,projects[],76
+Career Switchers & Returners,7,Projects,career-switchers-returners_92,What's this project called?,text,FALSE,,career-switchers-returners_91,YES,,projects[].name,77
+Career Switchers & Returners,7,Projects,career-switchers-returners_93,What was the project about?,text,FALSE,,career-switchers-returners_91,YES,,projects[].purpose,78
+Career Switchers & Returners,7,Projects,career-switchers-returners_94,What was your role on this project?,text,FALSE,,career-switchers-returners_91,YES,,projects[].role,79
+Career Switchers & Returners,7,Projects,career-switchers-returners_95,What did you personally build or contribute?,textarea,FALSE,,career-switchers-returners_91,YES,,projects[].contribution[],80
+Career Switchers & Returners,7,Projects,career-switchers-returners_96,What tools or technologies did you use?,text,FALSE,,career-switchers-returners_91,YES,,projects[].tools[],81
+Career Switchers & Returners,7,Projects,career-switchers-returners_97,What was the result or impact?,text,FALSE,,career-switchers-returners_91,YES,,projects[].result,82
+Career Switchers & Returners,7,Projects,career-switchers-returners_98,Who was this project for?,text,FALSE,,career-switchers-returners_91,YES,"e.g. a client, your school, a hackathon, personal use.",projects[].audience,83
+Career Switchers & Returners,7,Projects,career-switchers-returners_99,"Is there a link to this project (GitHub, live site, etc.)?",url,FALSE,,career-switchers-returners_91,YES,,projects[].url,84
+Career Switchers & Returners,7,Projects,career-switchers-returners_100,Anything else worth noting about this project?,text,FALSE,,career-switchers-returners_91,YES,,projects[].details[],85
+Career Switchers & Returners,8,Additional professional information,career-switchers-returners_70,Anything else about your work history worth mentioning?,yesno,FALSE,,,,"Optional — freelance gigs, short contracts, career breaks, etc.",additionalProfessionalInformation.otherExperience,86
+Career Switchers & Returners,8,Additional professional information,career-switchers-returners_78,Any relevant training or coursework to mention?,yesno,FALSE,,career-switchers-returners_71,YES,,additionalProfessionalInformation.training,87
+Career Switchers & Returners,8,Additional professional information,career-switchers-returners_110,Anything else worth adding to your resume?,text,FALSE,,,,Optional — anything that didn't fit above.,additionalProfessionalInformation.additionalAchievements,88
+Career Switchers & Returners,9,Certifications,career-switchers-returners_71,Do you have any certifications or licenses to add?,yesno,FALSE,,,,,certifications[],89
+Career Switchers & Returners,9,Certifications,career-switchers-returners_72,What's the certification called?,text,TRUE,,career-switchers-returners_71,YES,,certifications[].name,90
+Career Switchers & Returners,9,Certifications,career-switchers-returners_73,Who issued it?,text,TRUE,,career-switchers-returners_71,YES,,certifications[].issuer,91
+Career Switchers & Returners,9,Certifications,career-switchers-returners_74,When did you obtain it?,date,FALSE,,career-switchers-returners_71,YES,,certifications[].obtainedDate,92
+Career Switchers & Returners,9,Certifications,career-switchers-returners_75,"Does it expire? If so, when?",date,FALSE,,career-switchers-returners_71,YES,,certifications[].expiryDate,93
+Career Switchers & Returners,9,Certifications,career-switchers-returners_76,Do you have a credential ID or number? (optional),text,FALSE,,career-switchers-returners_71,YES,,certifications[].credentialNumber,94
+Career Switchers & Returners,9,Certifications,career-switchers-returners_77,Is this certification still active?,yesno,FALSE,,career-switchers-returners_71,YES,,certifications[].active,95
+Career Switchers & Returners,9,Certifications,career-switchers-returners_79,Do you have another certification to add?,yesno,FALSE,,career-switchers-returners_71,YES,,certifications[],96
+Career Switchers & Returners,9,Certifications,career-switchers-returners_80,How is this certification relevant to the role you want?,text,FALSE,,career-switchers-returners_71,YES,,certifications[].details[],97
+Career Switchers & Returners,10,Achievements,career-switchers-returners_49,Have you won any awards or achievements worth mentioning?,yesno,FALSE,,,,,achievements[],98
+Career Switchers & Returners,10,Achievements,career-switchers-returners_50,What was the award or achievement?,text,FALSE,,career-switchers-returners_49,YES,,achievements[].achievement,99
+Career Switchers & Returners,10,Achievements,career-switchers-returners_101,Do you have another achievement to add?,yesno,FALSE,,,,,achievements[],100
+Career Switchers & Returners,10,Achievements,career-switchers-returners_102,What was the achievement?,text,FALSE,,career-switchers-returners_101,YES,,achievements[].achievement,101
+Career Switchers & Returners,10,Achievements,career-switchers-returners_103,"Who recognized it, and when?",text,FALSE,,career-switchers-returners_101,YES,,achievements[].issuer,102
+Career Switchers & Returners,10,Achievements,career-switchers-returners_104,What was the result or significance of this achievement?,text,FALSE,,career-switchers-returners_101,YES,,achievements[].result,103
+Career Switchers & Returners,11,Publications,career-switchers-returners_105,Do you have any publications to include?,yesno,FALSE,,,,,publications[],104
+Career Switchers & Returners,11,Publications,career-switchers-returners_106,"What did you publish, where, and when?",text,FALSE,,career-switchers-returners_105,YES,,publications[].title,105
+Career Switchers & Returners,12,Leadership,career-switchers-returners_107,Do you have leadership or volunteering experience to add?,yesno,FALSE,,,,,leadershipVolunteering[],106
+Career Switchers & Returners,12,Leadership,career-switchers-returners_108,"What was the role, organization, and what did you contribute?",textarea,FALSE,,career-switchers-returners_107,YES,,leadershipVolunteering[].role,107
+Career Switchers & Returners,13,Volunteering,career-switchers-returners_109,Is there volunteer work you'd like to include separately?,yesno,FALSE,,,,,leadershipVolunteering[],108
+Career Switchers & Returners,14,Languages,career-switchers-returners_87,What languages are you proficient in?,text,FALSE,,,,,languages[].language,109
+Career Switchers & Returners,14,Languages,career-switchers-returners_88,How would you rate your proficiency in each?,text,FALSE,,,,"e.g. Fluent, Conversational, Basic.",languages[].proficiency,110
+Career Switchers & Returners,15,Job preferences,career-switchers-returners_111,What job titles are you interested in?,text,TRUE,,,,,nonResume.jobPreferences.titles,111
+Career Switchers & Returners,15,Job preferences,career-switchers-returners_112,Any alternative job titles you'd also consider?,text,FALSE,,,,,nonResume.jobPreferences.alternativeTitles,112
+Career Switchers & Returners,15,Job preferences,career-switchers-returners_113,Which industries are you interested in?,text,FALSE,,,,,nonResume.jobPreferences.industries,113
+Career Switchers & Returners,15,Job preferences,career-switchers-returners_114,Are there specific companies you'd love to work for?,text,FALSE,,,,,nonResume.jobPreferences.priorityCompanies,114
+Career Switchers & Returners,15,Job preferences,career-switchers-returners_115,Are there companies or types of roles you'd like to avoid?,text,FALSE,,,,,nonResume.jobPreferences.avoidedCompaniesOrRoles,115
+Career Switchers & Returners,15,Job preferences,career-switchers-returners_119,What employment type(s) are you looking for?,multiselect,FALSE,Full-time|Part-time|Internship|Contract|Freelance,,,,nonResume.jobPreferences.employmentTypes,116
+Career Switchers & Returners,16,Location preferences,career-switchers-returners_116,What locations are you open to working in?,text,TRUE,,,,,nonResume.locationPreferences.locations,117
+Career Switchers & Returners,16,Location preferences,career-switchers-returners_117,Are you open to relocating?,yesno,FALSE,,,,,nonResume.locationPreferences.relocate,118
+Career Switchers & Returners,16,Location preferences,career-switchers-returners_118,What's your preferred work arrangement?,dropdown,FALSE,Remote|Hybrid|On-site|Any,,,,nonResume.locationPreferences.workArrangement,119
+Career Switchers & Returners,17,Salary preferences,career-switchers-returners_120,What's your minimum expected salary or rate? (optional),text,FALSE,,,,"You can list it as annual, hourly, or per-project.",nonResume.salaryPreferences.minimum,120
+Career Switchers & Returners,18,Availability,career-switchers-returners_121,When can you start?,date,FALSE,,,,,nonResume.availability.startDate,121
+Career Switchers & Returners,18,Availability,career-switchers-returners_122,What's your notice period or expected availability?,text,FALSE,,,,"e.g. Immediately available, 2 weeks, 30 days.",nonResume.availability.noticePeriod,122
+Career Switchers & Returners,18,Availability,career-switchers-returners_127,Are you willing to travel for work?,yesno,FALSE,,,,,nonResume.availability.travel,123
+Career Switchers & Returners,18,Availability,career-switchers-returners_130,Anything else about your availability worth noting?,text,FALSE,,,,,nonResume.availability.additional,124
+Career Switchers & Returners,19,Work authorization,career-switchers-returners_123,Which country/countries are you authorized to work in?,text,TRUE,,,,,nonResume.workAuthorization.countries,125
+Career Switchers & Returners,19,Work authorization,career-switchers-returners_124,Will you require visa or work sponsorship?,yesno,FALSE,,,,,nonResume.workAuthorization.sponsorship,126
+Career Switchers & Returners,19,Work authorization,career-switchers-returners_125,What's your current work authorization status?,dropdown,FALSE,Citizen|Permanent Resident|Work Visa|Student Visa (OPT/CPT)|Requires Sponsorship,,,,nonResume.workAuthorization.status,127
+Career Switchers & Returners,19,Work authorization,career-switchers-returners_126,Does your work authorization have an expiry date? (optional),date,FALSE,,,,,nonResume.workAuthorization.expiry,128
+Career Switchers & Returners,19,Work authorization,career-switchers-returners_128,Do you have any work restrictions we should know about?,yesno,FALSE,,,,,nonResume.workAuthorization.restrictions,129
+Career Switchers & Returners,19,Work authorization,career-switchers-returners_129,Can your work authorization be verified if asked?,yesno,FALSE,,,,,nonResume.workAuthorization.verification,130
+Career Switchers & Returners,20,Application information,career-switchers-returners_131,Do you have a resume file ready to attach?,yesno,FALSE,,,,,nonResume.applicationInformation.hasResume,131
+Career Switchers & Returners,20,Application information,career-switchers-returners_132,Do you have a cover letter ready to attach?,yesno,FALSE,,,,,nonResume.applicationInformation.hasCoverLetter,132
+Career Switchers & Returners,20,Application information,career-switchers-returners_133,Do you have a portfolio to attach or link?,yesno,FALSE,,,,,nonResume.applicationInformation.hasPortfolio,133
+Career Switchers & Returners,20,Application information,career-switchers-returners_134,Do you have references you're able to share?,yesno,FALSE,,,,,nonResume.applicationInformation.hasReferences,134
+Career Switchers & Returners,20,Application information,career-switchers-returners_135,Who would you list as your preferred reference?,text,FALSE,,career-switchers-returners_134,YES,,nonResume.applicationInformation.preferredReference,135
+Career Switchers & Returners,20,Application information,career-switchers-returners_136,What company are they associated with?,text,FALSE,,career-switchers-returners_134,YES,,nonResume.applicationInformation.referenceCompany,136
+Career Switchers & Returners,20,Application information,career-switchers-returners_137,What's the best way to contact them?,text,FALSE,,career-switchers-returners_134,YES,,nonResume.applicationInformation.referenceContact,137
+Career Switchers & Returners,20,Application information,career-switchers-returners_138,How did you typically hear about roles like this?,text,FALSE,,,,"e.g. referral, LinkedIn, job board.",nonResume.applicationInformation.opportunitySource,138
+Career Switchers & Returners,20,Application information,career-switchers-returners_139,How would you summarize yourself in one line for an application form?,text,FALSE,,,,,nonResume.applicationInformation.standardSummary,139
+Career Switchers & Returners,20,Application information,career-switchers-returners_140,"How would you answer ""Tell me about yourself"" in a couple of sentences?",textarea,FALSE,,,,,nonResume.applicationInformation.standardTellMeAboutYourself,140
+Career Switchers & Returners,21,Application automation,career-switchers-returners_141,For automated applications: what job titles should we search for?,text,FALSE,,,,,nonResume.automationInformation.titles,141
+Career Switchers & Returners,21,Application automation,career-switchers-returners_142,Any alternative titles to search for as well?,text,FALSE,,,,,nonResume.automationInformation.alternativeTitles,142
+Career Switchers & Returners,21,Application automation,career-switchers-returners_143,Any priority companies to target first?,text,FALSE,,,,,nonResume.automationInformation.priorityCompanies,143
+Career Switchers & Returners,21,Application automation,career-switchers-returners_144,Any companies or industries to avoid entirely?,text,FALSE,,,,,nonResume.automationInformation.avoidedCompaniesOrIndustries,144
+Career Switchers & Returners,21,Application automation,career-switchers-returners_145,What locations should automated searches focus on?,text,FALSE,,,,,nonResume.automationInformation.locations,145
+Career Switchers & Returners,21,Application automation,career-switchers-returners_146,What's the minimum salary automated applications should filter for?,text,FALSE,,,,,nonResume.automationInformation.minimumSalary,146
+Career Switchers & Returners,21,Application automation,career-switchers-returners_147,What employment types and arrangements should be included?,text,FALSE,,,,"e.g. full-time remote, contract hybrid.",nonResume.automationInformation.employmentTypesAndArrangements,147
+Career Switchers & Returners,21,Application automation,career-switchers-returners_148,How many years of experience should be reflected in applications?,number,FALSE,,,,,nonResume.automationInformation.experienceYears,148
+Career Switchers & Returners,21,Application automation,career-switchers-returners_149,Why are you interested in these kinds of roles?,textarea,FALSE,,,,,nonResume.automationInformation.whyInterested,149
+Career Switchers & Returners,21,Application automation,career-switchers-returners_150,Why should an employer hire you for these roles?,textarea,FALSE,,,,,nonResume.automationInformation.whyHire,150
+Career Switchers & Returners,22,Additional application information,career-switchers-returners_151,What's your date of birth? (only if a specific application requires it),date,FALSE,,,,,nonResume.applicationOnlyInformation.dateOfBirth,151
+Career Switchers & Returners,22,Additional application information,career-switchers-returners_152,What's your nationality? (only if a specific application requires it),text,FALSE,,,,,nonResume.applicationOnlyInformation.nationality,152
+Career Switchers & Returners,22,Additional application information,career-switchers-returners_153,Do you have a document proving your work authorization?,text,FALSE,,,,,nonResume.applicationOnlyInformation.workAuthorizationDocument,153
+Career Switchers & Returners,22,Additional application information,career-switchers-returners_154,Have you previously worked for this company?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.previouslyWorkedForCompany,154
+Career Switchers & Returners,22,Additional application information,career-switchers-returners_155,Have you previously applied to this company?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.previouslyApplied,155
+Career Switchers & Returners,22,Additional application information,career-switchers-returners_156,Are you subject to any employment restriction (e.g. non-compete)?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.employmentRestriction,156
+Career Switchers & Returners,22,Additional application information,career-switchers-returners_157,Do you need any accommodation for an interview?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.interviewAccommodation,157
+Career Switchers & Returners,22,Additional application information,career-switchers-returners_158,Do you need any accommodation in the workplace?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.workplaceAccommodation,158
+Career Switchers & Returners,22,Additional application information,career-switchers-returners_159,Anything else you'd like included in applications?,text,FALSE,,,,,nonResume.applicationOnlyInformation.other,159
+Career Switchers & Returners,22,Additional application information,career-switchers-returners_160,Do you confirm the information you've provided is accurate?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.confirmation,160
+Freelance & Contract,1,Contact details,freelance-contract_1,What is your full name?,text,TRUE,,,,Your legal first and last name.,contact.fullName,1
+Freelance & Contract,1,Contact details,freelance-contract_2,How should your name appear on your resume?,text,FALSE,,,,Usually the same as above — change it if you go by something different professionally.,contact.resumeName,2
+Freelance & Contract,1,Contact details,freelance-contract_3,What email should employers contact you on?,email,TRUE,,,,"Use a clean, professional address.",contact.email,3
+Freelance & Contract,1,Contact details,freelance-contract_4,What phone number should employers use to reach you?,phone,TRUE,,,,Include your country code if you're applying internationally.,contact.phone,4
+Freelance & Contract,1,Contact details,freelance-contract_5,What city and state/country are you based in?,text,TRUE,,,,"e.g. Austin, TX or Manchester, UK.",contact.location,5
+Freelance & Contract,1,Contact details,freelance-contract_6,What's your LinkedIn profile URL?,url,FALSE,,,,,contact.linkedinUrl,6
+Freelance & Contract,1,Contact details,freelance-contract_7,"Do you have a portfolio, personal website, or GitHub to share?",url,FALSE,,,,"Paste the link — especially useful if you have code, writing, or design samples to show.",contact.portfolioUrl,7
+Freelance & Contract,2,Professional identity,freelance-contract_8,What role are you targeting?,text,TRUE,,,,The specific job title you want your resume to be built around.,professionalIdentity.targetRole,8
+Freelance & Contract,2,Professional identity,freelance-contract_9,Is there a second/alternative role title you'd also consider?,text,FALSE,,,,Optional — helps if you're open to more than one path.,professionalIdentity.alternativeRole,9
+Freelance & Contract,2,Professional identity,freelance-contract_10,"In one line, how would you describe yourself professionally?",text,FALSE,,,,"A short headline that sits under your name, e.g. ""Data-driven Marketing Analyst | 3 yrs in SaaS"".",professionalIdentity.headline,10
+Freelance & Contract,2,Professional identity,freelance-contract_52,"What's the work you're proudest of, or your strongest skill area?",textarea,FALSE,,,,,professionalIdentity.strongestWork,11
+Freelance & Contract,2,Professional identity,freelance-contract_53,What 3-4 qualities or strengths best describe how you work?,text,FALSE,,,,"e.g. detail-oriented, fast learner, calm under pressure.",professionalIdentity.qualities[],12
+Freelance & Contract,2,Professional identity,freelance-contract_54,What's the next step you're aiming for in your career?,text,FALSE,,,,,professionalIdentity.nextRole,13
+Freelance & Contract,2,Professional identity,freelance-contract_55,What industries or types of companies interest you most?,text,FALSE,,,,,professionalIdentity.industries,14
+Freelance & Contract,2,Professional identity,freelance-contract_56,What kind of problems or projects do you enjoy working on?,text,FALSE,,,,,professionalIdentity.preferredProblems,15
+Freelance & Contract,2,Professional identity,freelance-contract_57,What sets you apart from other candidates for this kind of role?,text,FALSE,,,,,professionalIdentity.differentiator,16
+Freelance & Contract,2,Professional identity,freelance-contract_58,What value or impact have you created in past roles or projects?,textarea,FALSE,,,,,professionalIdentity.valueCreated,17
+Freelance & Contract,2,Professional identity,freelance-contract_59,How would you describe the direction your career is heading?,text,FALSE,,,,,professionalIdentity.careerDirection,18
+Freelance & Contract,2,Professional identity,freelance-contract_60,What's the one thing you want an employer to take away about you?,text,FALSE,,,,,professionalIdentity.employerTakeaway,19
+Freelance & Contract,3,Professional summary,freelance-contract_51,Write a short professional summary in your own words.,textarea,TRUE,,,,"A few sentences on your background, strengths, and what you're looking for next. We'll help tighten this up.",summary,20
+Freelance & Contract,4,Experience,freelance-contract_11,"Do you have work experience (a job, internship, or similar) to add?",yesno,TRUE,,,,,experience[],21
+Freelance & Contract,4,Experience,freelance-contract_12,What's your job title?,text,TRUE,,freelance-contract_11,YES,,experience[].title,22
+Freelance & Contract,4,Experience,freelance-contract_13,What company or organization is this?,text,TRUE,,freelance-contract_11,YES,,experience[].employer,23
+Freelance & Contract,4,Experience,freelance-contract_14,Where is/was this role based?,text,FALSE,,freelance-contract_11,YES,"City and state/country, or ""Remote"".",experience[].location,24
+Freelance & Contract,4,Experience,freelance-contract_15,When did you start?,date,TRUE,,freelance-contract_11,YES,,experience[].startDate,25
+Freelance & Contract,4,Experience,freelance-contract_16,When did this role end? Leave blank if it's current.,date,FALSE,,freelance-contract_11,YES,,experience[].endDate,26
+Freelance & Contract,4,Experience,freelance-contract_17,What did you actually do in this role?,textarea,TRUE,,freelance-contract_11,YES,A few bullet points of your main responsibilities.,experience[].responsibilities[],27
+Freelance & Contract,4,Experience,freelance-contract_18,What are you most proud of achieving in this role?,textarea,FALSE,,freelance-contract_11,YES,"Focus on outcomes, not just tasks.",experience[].achievements[],28
+Freelance & Contract,4,Experience,freelance-contract_19,What measurable results did you deliver?,textarea,FALSE,,freelance-contract_11,YES,"Numbers, percentages, or concrete outcomes if you have them.",experience[].results[],29
+Freelance & Contract,4,Experience,freelance-contract_20,"What tools, software, or technologies did you use?",text,FALSE,,freelance-contract_11,YES,,experience[].tools[],30
+Freelance & Contract,4,Experience,freelance-contract_21,Do you have a previous (earlier) role to add as well?,yesno,FALSE,,,,,experience[],31
+Freelance & Contract,4,Experience,freelance-contract_22,What company or organization was this?,text,FALSE,,freelance-contract_21,YES,,experience[].employer,32
+Freelance & Contract,4,Experience,freelance-contract_23,What was your job title?,text,FALSE,,freelance-contract_21,YES,,experience[].title,33
+Freelance & Contract,4,Experience,freelance-contract_24,Where was this role based?,text,FALSE,,freelance-contract_21,YES,,experience[].location,34
+Freelance & Contract,4,Experience,freelance-contract_25,What were the start and end dates for this role?,text,FALSE,,freelance-contract_21,YES,e.g. Jan 2019 – Mar 2021.,experience[].sourceDetails,35
+Freelance & Contract,4,Experience,freelance-contract_26,What did you do in this role?,textarea,FALSE,,freelance-contract_21,YES,,experience[].responsibilities[],36
+Freelance & Contract,4,Experience,freelance-contract_27,What are you most proud of achieving here?,textarea,FALSE,,freelance-contract_21,YES,,experience[].achievements[],37
+Freelance & Contract,4,Experience,freelance-contract_28,What measurable results did you deliver?,textarea,FALSE,,freelance-contract_21,YES,,experience[].results[],38
+Freelance & Contract,4,Experience,freelance-contract_29,"What tools, software, or technologies did you use?",text,FALSE,,freelance-contract_21,YES,,experience[].tools[],39
+Freelance & Contract,4,Experience,freelance-contract_30,Do you have another (third) role to add?,yesno,FALSE,,freelance-contract_21,YES,,experience[],40
+Freelance & Contract,4,Experience,freelance-contract_61,Do you want to add this additional role's details?,yesno,FALSE,,,,,experience[],41
+Freelance & Contract,4,Experience,freelance-contract_62,"What company, dates, and title was this?",text,FALSE,,freelance-contract_61,YES,"One line is fine, e.g. ""Analyst, Acme Co, 2016–2018"".",experience[].sourceDetails,42
+Freelance & Contract,4,Experience,freelance-contract_63,What did you do in this role?,textarea,FALSE,,freelance-contract_61,YES,,experience[].responsibilities[],43
+Freelance & Contract,4,Experience,freelance-contract_64,What are you most proud of achieving here?,textarea,FALSE,,freelance-contract_61,YES,,experience[].achievements[],44
+Freelance & Contract,4,Experience,freelance-contract_65,What measurable results did you deliver?,textarea,FALSE,,freelance-contract_61,YES,,experience[].results[],45
+Freelance & Contract,4,Experience,freelance-contract_66,What problems did you solve in this role?,textarea,FALSE,,freelance-contract_61,YES,,experience[].problemsSolved[],46
+Freelance & Contract,4,Experience,freelance-contract_67,Did you lead or manage anyone in this role?,yesno,FALSE,,freelance-contract_61,YES,,experience[].leadershipScope,47
+Freelance & Contract,4,Experience,freelance-contract_68,"What tools, software, or technologies did you use?",text,FALSE,,freelance-contract_61,YES,,experience[].tools[],48
+Freelance & Contract,4,Experience,freelance-contract_69,"Why did you leave, or what prompted the move? (optional)",text,FALSE,,freelance-contract_61,YES,Only include this if it's relevant — you can leave it blank.,experience[].departureContext,49
+Freelance & Contract,5,Skills,freelance-contract_41,What are your strongest professional or soft skills?,textarea,FALSE,,,,"e.g. communication, leadership, problem-solving — comma-separated.",skills.professional[],50
+Freelance & Contract,5,Skills,freelance-contract_42,What tools or software are you comfortable using?,textarea,FALSE,,,,,skills.tools[],51
+Freelance & Contract,5,Skills,freelance-contract_81,What technical skills do you have?,textarea,FALSE,,,,"Languages, frameworks, platforms — whatever applies to your field.",skills.technical[],52
+Freelance & Contract,5,Skills,freelance-contract_82,What business or domain-specific skills do you have?,text,FALSE,,,,,skills.businessAndDomain[],53
+Freelance & Contract,5,Skills,freelance-contract_83,What analytical skills do you bring?,text,FALSE,,,,,skills.analytical[],54
+Freelance & Contract,5,Skills,freelance-contract_84,How would you describe your communication and leadership skills?,text,FALSE,,,,,skills.communicationAndLeadership[],55
+Freelance & Contract,5,Skills,freelance-contract_85,Any additional tools you're proficient in?,text,FALSE,,,,,skills.tools[],56
+Freelance & Contract,5,Skills,freelance-contract_86,What programming languages or technical systems do you know?,text,FALSE,,,,,skills.programmingAndSystems[],57
+Freelance & Contract,5,Skills,freelance-contract_89,What's the skill you're strongest at?,text,FALSE,,,,,skills.strongest[],58
+Freelance & Contract,5,Skills,freelance-contract_90,What's a skill you're actively developing?,text,FALSE,,,,,skills.improving[],59
+Freelance & Contract,6,Projects,freelance-contract_43,Do you have a project you'd like to include?,yesno,FALSE,,,,,projects[],60
+Freelance & Contract,6,Projects,freelance-contract_44,"What's the project called, and what was it about?",text,TRUE,,freelance-contract_43,YES,,projects[].name,61
+Freelance & Contract,6,Projects,freelance-contract_45,What did you personally build or contribute?,textarea,TRUE,,freelance-contract_43,YES,,projects[].contribution[],62
+Freelance & Contract,6,Projects,freelance-contract_46,What tools or technologies did you use?,text,FALSE,,freelance-contract_43,YES,,projects[].tools[],63
+Freelance & Contract,6,Projects,freelance-contract_47,What was the result or impact?,text,FALSE,,freelance-contract_43,YES,,projects[].result,64
+Freelance & Contract,6,Projects,freelance-contract_48,Do you have another project to add?,yesno,FALSE,,freelance-contract_43,YES,,projects[],65
+Freelance & Contract,6,Projects,freelance-contract_91,Would you like to add another project?,yesno,FALSE,,,,,projects[],66
+Freelance & Contract,6,Projects,freelance-contract_92,What's this project called?,text,FALSE,,freelance-contract_91,YES,,projects[].name,67
+Freelance & Contract,6,Projects,freelance-contract_93,What was the project about?,text,FALSE,,freelance-contract_91,YES,,projects[].purpose,68
+Freelance & Contract,6,Projects,freelance-contract_94,What was your role on this project?,text,FALSE,,freelance-contract_91,YES,,projects[].role,69
+Freelance & Contract,6,Projects,freelance-contract_95,What did you personally build or contribute?,textarea,FALSE,,freelance-contract_91,YES,,projects[].contribution[],70
+Freelance & Contract,6,Projects,freelance-contract_96,What tools or technologies did you use?,text,FALSE,,freelance-contract_91,YES,,projects[].tools[],71
+Freelance & Contract,6,Projects,freelance-contract_97,What was the result or impact?,text,FALSE,,freelance-contract_91,YES,,projects[].result,72
+Freelance & Contract,6,Projects,freelance-contract_98,Who was this project for?,text,FALSE,,freelance-contract_91,YES,"e.g. a client, your school, a hackathon, personal use.",projects[].audience,73
+Freelance & Contract,6,Projects,freelance-contract_99,"Is there a link to this project (GitHub, live site, etc.)?",url,FALSE,,freelance-contract_91,YES,,projects[].url,74
+Freelance & Contract,6,Projects,freelance-contract_100,Anything else worth noting about this project?,text,FALSE,,freelance-contract_91,YES,,projects[].details[],75
+Freelance & Contract,7,Education,freelance-contract_31,What degree or qualification did you earn (or are working toward)?,text,TRUE,,,,,education[].qualification,76
+Freelance & Contract,7,Education,freelance-contract_32,What did you study?,text,FALSE,,,,Your major or field of study.,education[].subject,77
+Freelance & Contract,7,Education,freelance-contract_33,"What school, college, or university is this?",text,TRUE,,,,,education[].institution,78
+Freelance & Contract,7,Education,freelance-contract_34,Where is this institution located?,text,FALSE,,,,,education[].location,79
+Freelance & Contract,7,Education,freelance-contract_35,When did you start?,date,FALSE,,,,,education[].startDate,80
+Freelance & Contract,7,Education,freelance-contract_36,When did you graduate (or expect to)?,date,TRUE,,,,,education[].endDate,81
+Freelance & Contract,7,Education,freelance-contract_37,What was your GPA or final result? (optional),number,FALSE,,,,,education[].result,82
+Freelance & Contract,7,Education,freelance-contract_38,"Do you have academic honors, distinctions, or a notable GPA to mention?",yesno,FALSE,,,,,education[].honours,83
+Freelance & Contract,7,Education,freelance-contract_39,Do you have a second degree or qualification to add?,yesno,FALSE,,,,,education[],84
+Freelance & Contract,7,Education,freelance-contract_40,"Enter the degree, institution, and dates for your second qualification.",text,FALSE,,freelance-contract_39,YES,,education[].details[],85
+Freelance & Contract,8,Certifications,freelance-contract_71,Do you have any certifications or licenses to add?,yesno,FALSE,,,,,certifications[],86
+Freelance & Contract,8,Certifications,freelance-contract_72,What's the certification called?,text,TRUE,,freelance-contract_71,YES,,certifications[].name,87
+Freelance & Contract,8,Certifications,freelance-contract_73,Who issued it?,text,TRUE,,freelance-contract_71,YES,,certifications[].issuer,88
+Freelance & Contract,8,Certifications,freelance-contract_74,When did you obtain it?,date,FALSE,,freelance-contract_71,YES,,certifications[].obtainedDate,89
+Freelance & Contract,8,Certifications,freelance-contract_75,"Does it expire? If so, when?",date,FALSE,,freelance-contract_71,YES,,certifications[].expiryDate,90
+Freelance & Contract,8,Certifications,freelance-contract_76,Do you have a credential ID or number? (optional),text,FALSE,,freelance-contract_71,YES,,certifications[].credentialNumber,91
+Freelance & Contract,8,Certifications,freelance-contract_77,Is this certification still active?,yesno,FALSE,,freelance-contract_71,YES,,certifications[].active,92
+Freelance & Contract,8,Certifications,freelance-contract_79,Do you have another certification to add?,yesno,FALSE,,freelance-contract_71,YES,,certifications[],93
+Freelance & Contract,8,Certifications,freelance-contract_80,How is this certification relevant to the role you want?,text,FALSE,,freelance-contract_71,YES,,certifications[].details[],94
+Freelance & Contract,9,Achievements,freelance-contract_49,Have you won any awards or achievements worth mentioning?,yesno,FALSE,,,,,achievements[],95
+Freelance & Contract,9,Achievements,freelance-contract_50,What was the award or achievement?,text,FALSE,,freelance-contract_49,YES,,achievements[].achievement,96
+Freelance & Contract,9,Achievements,freelance-contract_101,Do you have another achievement to add?,yesno,FALSE,,,,,achievements[],97
+Freelance & Contract,9,Achievements,freelance-contract_102,What was the achievement?,text,FALSE,,freelance-contract_101,YES,,achievements[].achievement,98
+Freelance & Contract,9,Achievements,freelance-contract_103,"Who recognized it, and when?",text,FALSE,,freelance-contract_101,YES,,achievements[].issuer,99
+Freelance & Contract,9,Achievements,freelance-contract_104,What was the result or significance of this achievement?,text,FALSE,,freelance-contract_101,YES,,achievements[].result,100
+Freelance & Contract,10,Additional professional information,freelance-contract_70,Anything else about your work history worth mentioning?,yesno,FALSE,,,,"Optional — freelance gigs, short contracts, career breaks, etc.",additionalProfessionalInformation.otherExperience,101
+Freelance & Contract,10,Additional professional information,freelance-contract_78,Any relevant training or coursework to mention?,yesno,FALSE,,freelance-contract_71,YES,,additionalProfessionalInformation.training,102
+Freelance & Contract,10,Additional professional information,freelance-contract_110,Anything else worth adding to your resume?,text,FALSE,,,,Optional — anything that didn't fit above.,additionalProfessionalInformation.additionalAchievements,103
+Freelance & Contract,11,Publications,freelance-contract_105,Do you have any publications to include?,yesno,FALSE,,,,,publications[],104
+Freelance & Contract,11,Publications,freelance-contract_106,"What did you publish, where, and when?",text,FALSE,,freelance-contract_105,YES,,publications[].title,105
+Freelance & Contract,12,Leadership,freelance-contract_107,Do you have leadership or volunteering experience to add?,yesno,FALSE,,,,,leadershipVolunteering[],106
+Freelance & Contract,12,Leadership,freelance-contract_108,"What was the role, organization, and what did you contribute?",textarea,FALSE,,freelance-contract_107,YES,,leadershipVolunteering[].role,107
+Freelance & Contract,13,Volunteering,freelance-contract_109,Is there volunteer work you'd like to include separately?,yesno,FALSE,,,,,leadershipVolunteering[],108
+Freelance & Contract,14,Languages,freelance-contract_87,What languages are you proficient in?,text,FALSE,,,,,languages[].language,109
+Freelance & Contract,14,Languages,freelance-contract_88,How would you rate your proficiency in each?,text,FALSE,,,,"e.g. Fluent, Conversational, Basic.",languages[].proficiency,110
+Freelance & Contract,15,Job preferences,freelance-contract_111,What job titles are you interested in?,text,TRUE,,,,,nonResume.jobPreferences.titles,111
+Freelance & Contract,15,Job preferences,freelance-contract_112,Any alternative job titles you'd also consider?,text,FALSE,,,,,nonResume.jobPreferences.alternativeTitles,112
+Freelance & Contract,15,Job preferences,freelance-contract_113,Which industries are you interested in?,text,FALSE,,,,,nonResume.jobPreferences.industries,113
+Freelance & Contract,15,Job preferences,freelance-contract_114,Are there specific companies you'd love to work for?,text,FALSE,,,,,nonResume.jobPreferences.priorityCompanies,114
+Freelance & Contract,15,Job preferences,freelance-contract_115,Are there companies or types of roles you'd like to avoid?,text,FALSE,,,,,nonResume.jobPreferences.avoidedCompaniesOrRoles,115
+Freelance & Contract,15,Job preferences,freelance-contract_119,What employment type(s) are you looking for?,multiselect,FALSE,Full-time|Part-time|Internship|Contract|Freelance,,,,nonResume.jobPreferences.employmentTypes,116
+Freelance & Contract,16,Location preferences,freelance-contract_116,What locations are you open to working in?,text,TRUE,,,,,nonResume.locationPreferences.locations,117
+Freelance & Contract,16,Location preferences,freelance-contract_117,Are you open to relocating?,yesno,FALSE,,,,,nonResume.locationPreferences.relocate,118
+Freelance & Contract,16,Location preferences,freelance-contract_118,What's your preferred work arrangement?,dropdown,FALSE,Remote|Hybrid|On-site|Any,,,,nonResume.locationPreferences.workArrangement,119
+Freelance & Contract,17,Salary preferences,freelance-contract_120,What's your minimum expected salary or rate? (optional),text,FALSE,,,,"You can list it as annual, hourly, or per-project.",nonResume.salaryPreferences.minimum,120
+Freelance & Contract,18,Availability,freelance-contract_121,When can you start?,date,FALSE,,,,,nonResume.availability.startDate,121
+Freelance & Contract,18,Availability,freelance-contract_122,What's your notice period or expected availability?,text,FALSE,,,,"e.g. Immediately available, 2 weeks, 30 days.",nonResume.availability.noticePeriod,122
+Freelance & Contract,18,Availability,freelance-contract_127,Are you willing to travel for work?,yesno,FALSE,,,,,nonResume.availability.travel,123
+Freelance & Contract,18,Availability,freelance-contract_130,Anything else about your availability worth noting?,text,FALSE,,,,,nonResume.availability.additional,124
+Freelance & Contract,19,Work authorization,freelance-contract_123,Which country/countries are you authorized to work in?,text,TRUE,,,,,nonResume.workAuthorization.countries,125
+Freelance & Contract,19,Work authorization,freelance-contract_124,Will you require visa or work sponsorship?,yesno,FALSE,,,,,nonResume.workAuthorization.sponsorship,126
+Freelance & Contract,19,Work authorization,freelance-contract_125,What's your current work authorization status?,dropdown,FALSE,Citizen|Permanent Resident|Work Visa|Student Visa (OPT/CPT)|Requires Sponsorship,,,,nonResume.workAuthorization.status,127
+Freelance & Contract,19,Work authorization,freelance-contract_126,Does your work authorization have an expiry date? (optional),date,FALSE,,,,,nonResume.workAuthorization.expiry,128
+Freelance & Contract,19,Work authorization,freelance-contract_128,Do you have any work restrictions we should know about?,yesno,FALSE,,,,,nonResume.workAuthorization.restrictions,129
+Freelance & Contract,19,Work authorization,freelance-contract_129,Can your work authorization be verified if asked?,yesno,FALSE,,,,,nonResume.workAuthorization.verification,130
+Freelance & Contract,20,Application information,freelance-contract_131,Do you have a resume file ready to attach?,yesno,FALSE,,,,,nonResume.applicationInformation.hasResume,131
+Freelance & Contract,20,Application information,freelance-contract_132,Do you have a cover letter ready to attach?,yesno,FALSE,,,,,nonResume.applicationInformation.hasCoverLetter,132
+Freelance & Contract,20,Application information,freelance-contract_133,Do you have a portfolio to attach or link?,yesno,FALSE,,,,,nonResume.applicationInformation.hasPortfolio,133
+Freelance & Contract,20,Application information,freelance-contract_134,Do you have references you're able to share?,yesno,FALSE,,,,,nonResume.applicationInformation.hasReferences,134
+Freelance & Contract,20,Application information,freelance-contract_135,Who would you list as your preferred reference?,text,FALSE,,freelance-contract_134,YES,,nonResume.applicationInformation.preferredReference,135
+Freelance & Contract,20,Application information,freelance-contract_136,What company are they associated with?,text,FALSE,,freelance-contract_134,YES,,nonResume.applicationInformation.referenceCompany,136
+Freelance & Contract,20,Application information,freelance-contract_137,What's the best way to contact them?,text,FALSE,,freelance-contract_134,YES,,nonResume.applicationInformation.referenceContact,137
+Freelance & Contract,20,Application information,freelance-contract_138,How did you typically hear about roles like this?,text,FALSE,,,,"e.g. referral, LinkedIn, job board.",nonResume.applicationInformation.opportunitySource,138
+Freelance & Contract,20,Application information,freelance-contract_139,How would you summarize yourself in one line for an application form?,text,FALSE,,,,,nonResume.applicationInformation.standardSummary,139
+Freelance & Contract,20,Application information,freelance-contract_140,"How would you answer ""Tell me about yourself"" in a couple of sentences?",textarea,FALSE,,,,,nonResume.applicationInformation.standardTellMeAboutYourself,140
+Freelance & Contract,21,Application automation,freelance-contract_141,For automated applications: what job titles should we search for?,text,FALSE,,,,,nonResume.automationInformation.titles,141
+Freelance & Contract,21,Application automation,freelance-contract_142,Any alternative titles to search for as well?,text,FALSE,,,,,nonResume.automationInformation.alternativeTitles,142
+Freelance & Contract,21,Application automation,freelance-contract_143,Any priority companies to target first?,text,FALSE,,,,,nonResume.automationInformation.priorityCompanies,143
+Freelance & Contract,21,Application automation,freelance-contract_144,Any companies or industries to avoid entirely?,text,FALSE,,,,,nonResume.automationInformation.avoidedCompaniesOrIndustries,144
+Freelance & Contract,21,Application automation,freelance-contract_145,What locations should automated searches focus on?,text,FALSE,,,,,nonResume.automationInformation.locations,145
+Freelance & Contract,21,Application automation,freelance-contract_146,What's the minimum salary automated applications should filter for?,text,FALSE,,,,,nonResume.automationInformation.minimumSalary,146
+Freelance & Contract,21,Application automation,freelance-contract_147,What employment types and arrangements should be included?,text,FALSE,,,,"e.g. full-time remote, contract hybrid.",nonResume.automationInformation.employmentTypesAndArrangements,147
+Freelance & Contract,21,Application automation,freelance-contract_148,How many years of experience should be reflected in applications?,number,FALSE,,,,,nonResume.automationInformation.experienceYears,148
+Freelance & Contract,21,Application automation,freelance-contract_149,Why are you interested in these kinds of roles?,textarea,FALSE,,,,,nonResume.automationInformation.whyInterested,149
+Freelance & Contract,21,Application automation,freelance-contract_150,Why should an employer hire you for these roles?,textarea,FALSE,,,,,nonResume.automationInformation.whyHire,150
+Freelance & Contract,22,Additional application information,freelance-contract_151,What's your date of birth? (only if a specific application requires it),date,FALSE,,,,,nonResume.applicationOnlyInformation.dateOfBirth,151
+Freelance & Contract,22,Additional application information,freelance-contract_152,What's your nationality? (only if a specific application requires it),text,FALSE,,,,,nonResume.applicationOnlyInformation.nationality,152
+Freelance & Contract,22,Additional application information,freelance-contract_153,Do you have a document proving your work authorization?,text,FALSE,,,,,nonResume.applicationOnlyInformation.workAuthorizationDocument,153
+Freelance & Contract,22,Additional application information,freelance-contract_154,Have you previously worked for this company?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.previouslyWorkedForCompany,154
+Freelance & Contract,22,Additional application information,freelance-contract_155,Have you previously applied to this company?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.previouslyApplied,155
+Freelance & Contract,22,Additional application information,freelance-contract_156,Are you subject to any employment restriction (e.g. non-compete)?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.employmentRestriction,156
+Freelance & Contract,22,Additional application information,freelance-contract_157,Do you need any accommodation for an interview?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.interviewAccommodation,157
+Freelance & Contract,22,Additional application information,freelance-contract_158,Do you need any accommodation in the workplace?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.workplaceAccommodation,158
+Freelance & Contract,22,Additional application information,freelance-contract_159,Anything else you'd like included in applications?,text,FALSE,,,,,nonResume.applicationOnlyInformation.other,159
+Freelance & Contract,22,Additional application information,freelance-contract_160,Do you confirm the information you've provided is accurate?,yesno,FALSE,,,,,nonResume.applicationOnlyInformation.confirmation,160

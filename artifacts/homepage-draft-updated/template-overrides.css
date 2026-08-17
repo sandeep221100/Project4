@@ -1,0 +1,29 @@
+.resume-mini {
+  position: absolute;
+  z-index: 4;
+  top: 8px;
+  right: 0;
+  width: 212px;
+  padding: 14px;
+  border: var(--stroke-width) solid var(--stroke-main);
+  border-radius: var(--radius-md);
+  background: #fff;
+  box-shadow: 5px 5px 0 var(--color-blue);
+  transform: rotate(4deg);
+}
+.resume-mini .editorial-badge { padding: 5px 8px; font-size: 7px; box-shadow: none; transform: none; }
+.resume-mini header { margin: 14px 0; text-align: center; }
+.resume-mini header b { display: block; font-size: 0; }
+.resume-mini header b::after { content: "MAYA IYER"; font: 700 13px "Space Grotesk"; letter-spacing: .08em; }
+.resume-mini header small { font-size: 0; }
+.resume-mini header small::after { content: "Product Strategist"; font-size: 7px; }
+.resume-mini small { display: block; margin-top: 3px; color: #697079; font-size: 7px; }
+.resume-mini label { display: block; margin: 13px 0 6px; color: #315a7d; font: 7px "DM Mono"; letter-spacing: .1em; }
+.resume-mini p { display: grid; gap: 5px; }
+.resume-mini p i { display: block; height: 4px; background: #dce0e3; }
+.resume-mini p i:nth-child(2) { width: 83%; }
+.resume-mini p i:nth-child(3) { width: 63%; }
+.resume-mini > div { margin-top: 8px; }
+.resume-mini > div b { display: block; font-size: 8px; }
+.chart { display: none; }
+@media (max-width: 850px) { .resume-mini { width: 190px; } }

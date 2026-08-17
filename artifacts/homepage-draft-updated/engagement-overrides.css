@@ -1,0 +1,37 @@
+/* Sits in the nav's flex flow, in the gap before the primary nav links. */
+.save-login {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: auto;
+  margin-right: 27px;
+  padding: 7px 9px;
+  border: 1.5px solid var(--stroke-main);
+  border-radius: var(--radius-sm);
+  background: var(--bg-canvas);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .05em;
+  white-space: nowrap;
+  box-shadow: 5px 5px 0 var(--stroke-main);
+  transition: .2s;
+}
+.save-login::before { content: "↳"; color: #315a7d; font-size: 14px; }
+.save-login:hover { background: var(--color-gold); box-shadow: 2px 2px 0 var(--stroke-main); transform: translate(3px, 3px); }
+
+/* A clear support point at the end of the page. */
+footer { flex-wrap: wrap; padding: 19px 0; }
+footer::before {
+  order: -1;
+  width: 100%;
+  margin-bottom: 15px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid var(--stroke-main);
+  color: var(--stroke-main);
+  content: "Questions or feedback?  hello@careercanvas.com  ·  Your profile is private and always yours.";
+  font-size: 10px;
+  font-weight: 600;
+}
+@media (max-width: 850px) {
+  .save-login { margin-right: 12px; padding: 6px 8px; font-size: 8px; }
+}
