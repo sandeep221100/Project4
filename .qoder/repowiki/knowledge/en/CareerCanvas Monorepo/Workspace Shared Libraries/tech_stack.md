@@ -1,0 +1,1 @@
+Orval + OpenAPI for API contract-driven code generation; Drizzle ORM with drizzle-zod for database schema-to-Zod conversion; Zod used uniformly across api-zod and db for runtime validation; all packages use pnpm workspaces with catalog-managed dependency versions.

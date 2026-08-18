@@ -1,0 +1,1 @@
+Built and served as a standalone Vite project under `artifacts/job-application-master-profile/`; no cross-module build script — each child module is consumed as plain TypeScript modules imported directly by `App.tsx`.

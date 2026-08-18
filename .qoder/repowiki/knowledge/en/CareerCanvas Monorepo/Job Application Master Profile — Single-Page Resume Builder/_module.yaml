@@ -1,0 +1,8 @@
+schema_version: 1
+module_path: job_application_master_profile
+title: Job Application Master Profile — Single-Page Resume Builder
+scope:
+    - artifacts/job-application-master-profile/
+source_files: []
+depends_on: []
+related_to: []

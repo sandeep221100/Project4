@@ -1,0 +1,4 @@
+- Route handlers return responses validated against Zod schemas from `@workspace/api-zod` before calling `res.json`.
+- Each Express route module exports a default `IRouter` instance created via `Router()` and mounted into the parent router rather than registering handlers directly on the app.
+- Structured logging uses the shared Pino logger from `./lib/logger` with object payloads (e.g. `{ err }`, `{ port }`) instead of string interpolation.
+- Runtime configuration is read from environment variables at process startup and throws descriptive errors when required values like `PORT` are missing or invalid.

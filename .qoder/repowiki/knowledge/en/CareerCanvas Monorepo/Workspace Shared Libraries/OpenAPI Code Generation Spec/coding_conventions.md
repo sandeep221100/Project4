@@ -1,0 +1,3 @@
+- The OpenAPI document's info title is forced to `Api` via an Orval input transformer so generated entry files consistently resolve to `api.ts` across all targets.
+- Generated artifacts are emitted in `split` mode with `clean: true` and `prettier: true` so each run fully replaces previous output and keeps formatting consistent.
+- Each Orval target configures its own `input.target` pointing at the local `./openapi.yaml`, keeping the spec path relative to this package while outputs are routed to external library directories.

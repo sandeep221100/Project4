@@ -1,0 +1,17 @@
+schema_version: 1
+module_path: job_application_master_profile/app_pages_and_entry
+title: Job Application Master Profile — App Shell & Questionnaire Pages
+scope:
+    - artifacts/job-application-master-profile/src/pages/
+    - artifacts/job-application-master-profile/src/Landing.tsx
+    - artifacts/job-application-master-profile/src/ResumeBuilder.tsx
+    - artifacts/job-application-master-profile/src/ResumeImport.tsx
+    - artifacts/job-application-master-profile/src/RoleSelect.tsx
+    - artifacts/job-application-master-profile/src/App.tsx
+    - artifacts/job-application-master-profile/src/main.tsx
+    - artifacts/job-application-master-profile/src/masterProfile.ts
+    - artifacts/job-application-master-profile/src/questionnaire.ts
+source_files: []
+depends_on: []
+related_to:
+    - path: shared_libs/api_client_react

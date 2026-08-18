@@ -1,0 +1,1 @@
+TypeScript ESM package (`type: module`) depending on `zod` for schema validation; uses pnpm workspace catalog for dependency versioning.

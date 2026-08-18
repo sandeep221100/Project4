@@ -1,0 +1,10 @@
+schema_version: 1
+module_path: shared_libs/api_zod
+title: API Zod Schema Re-export Library
+scope:
+    - lib/api-zod/
+source_files: []
+depends_on: []
+related_to:
+    - path: api_server
+    - path: shared_libs/api_spec

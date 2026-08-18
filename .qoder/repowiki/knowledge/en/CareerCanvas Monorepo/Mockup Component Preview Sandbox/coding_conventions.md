@@ -1,0 +1,4 @@
+- Mockup components are placed under `src/components/mockups/` as `.tsx` files and must export at least one function component (resolved in order: default → Preview → named → last export).
+- Files or directories whose name starts with an underscore (`_`) are excluded from auto-discovery by both the glob pattern and the preview path filter.
+- Generated artifacts are written to `src/.generated/` (e.g. `mockup-components.ts`) and consumed via relative imports rather than being committed as hand-edited code.
+- UI components live under `src/components/ui/` following the shadcn/ui convention, each wrapping a Radix primitive and composed with class-variance-authority utilities.

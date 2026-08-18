@@ -1,0 +1,11 @@
+schema_version: 1
+module_path: job_application_master_profile/resume_pipeline
+title: Resume Import, Mapping & Optimization Pipeline
+scope:
+    - artifacts/job-application-master-profile/src/resumeParser.ts
+    - artifacts/job-application-master-profile/src/resumeMapper.ts
+    - artifacts/job-application-master-profile/src/resumeOptimizer.ts
+    - artifacts/job-application-master-profile/src/resumeDocument.ts
+source_files: []
+depends_on: []
+related_to: []

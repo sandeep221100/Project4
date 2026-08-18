@@ -1,0 +1,1 @@
+A browser-only React application that guides users through a role-scoped questionnaire, normalizes answers into a typed MasterProfile, and renders downloadable PDF/DOCX resumes via a shared resume pipeline.

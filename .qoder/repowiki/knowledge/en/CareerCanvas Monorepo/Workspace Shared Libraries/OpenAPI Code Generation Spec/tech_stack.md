@@ -1,0 +1,1 @@
+Orval v8 with react-query client generator and zod schema generator; uses Orval's `split` mode and custom fetch mutator pattern.

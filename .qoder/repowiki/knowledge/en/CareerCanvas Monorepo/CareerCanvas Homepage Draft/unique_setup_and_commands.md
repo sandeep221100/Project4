@@ -1,0 +1,1 @@
+None — the page renders directly by opening `index.html` in a browser; it requires only an internet connection to load the Google Fonts CDN.

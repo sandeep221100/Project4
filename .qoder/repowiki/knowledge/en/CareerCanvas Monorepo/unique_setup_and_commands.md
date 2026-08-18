@@ -1,0 +1,1 @@
+`pnpm install` enforces use of pnpm (preinstall script rejects npm/yarn); `pnpm build` runs workspace-wide typecheck then builds every package that defines a build script; `pnpm typecheck` first typechecks libs via `tsc --build`, then filters to artifacts and scripts packages.

@@ -1,0 +1,1 @@
+A curated collection of accessible, composable React UI primitives built on Radix UI and Tailwind CSS, providing buttons, forms, dialogs, navigation, feedback, and layout components for the job application master profile.

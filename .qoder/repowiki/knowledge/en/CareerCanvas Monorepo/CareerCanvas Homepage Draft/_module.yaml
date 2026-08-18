@@ -1,0 +1,8 @@
+schema_version: 1
+module_path: homepage_draft
+title: CareerCanvas Homepage Draft
+scope:
+    - artifacts/homepage-draft-updated/
+source_files: []
+depends_on: []
+related_to: []

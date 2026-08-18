@@ -1,0 +1,1 @@
+Parses uploaded PDF/DOCX resumes into structured data, maps a MasterProfile to a canonical ResumeDocument, optimizes it for target roles/job descriptions, and renders it as downloadable PDF or DOCX.

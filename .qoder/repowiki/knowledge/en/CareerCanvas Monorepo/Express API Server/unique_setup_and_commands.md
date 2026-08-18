@@ -1,0 +1,1 @@
+Build via `pnpm run build` (runs `node ./build.mjs`); development via `pnpm run dev` which sets `NODE_ENV=development`, builds, then starts with source maps; production runs `node --enable-source-maps ./dist/index.mjs` with `PORT` required at runtime. The Replit artifact declares local port 8080 and probes `/api/healthz` for startup readiness.

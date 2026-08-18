@@ -1,0 +1,8 @@
+schema_version: 1
+module_path: job_application_master_profile/ui_component_library
+title: UI Component Library (Radix-based Shadcn-style Primitives)
+scope:
+    - artifacts/job-application-master-profile/src/components/ui/
+source_files: []
+depends_on: []
+related_to: []

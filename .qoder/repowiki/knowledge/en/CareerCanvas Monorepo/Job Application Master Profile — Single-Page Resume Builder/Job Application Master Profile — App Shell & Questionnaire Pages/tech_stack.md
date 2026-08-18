@@ -1,0 +1,1 @@
+React 18 with `react-dom/client` `createRoot`, TypeScript, Lucide icons, and CSS modules/stylesheets; persistence via `localStorage`; PDF/Word export delegated to sibling `resumeMapper`/`resumeDocument` modules.

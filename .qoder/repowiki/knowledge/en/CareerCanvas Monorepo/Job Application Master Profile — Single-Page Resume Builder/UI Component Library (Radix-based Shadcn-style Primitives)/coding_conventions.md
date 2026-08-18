@@ -1,0 +1,6 @@
+- Components are exported as named `forwardRef` functions with an explicit `displayName` set to the component name for debugging.
+- Styling is composed by merging default Tailwind classes with user-supplied `className` through the shared `cn` utility from `@/lib/utils`.
+- Complex components wrap corresponding `@radix-ui/*` primitives and re-export them under a simplified namespace (e.g. `Dialog = DialogPrimitive.Root`, `DialogOverlay`, `DialogContent`).
+- Variant-based styling is declared with `cva` and consumed via `buttonVariants({ variant, size, className })`, with `defaultVariants` set per component.
+- Form-related components communicate state through React `createContext` (`FormFieldContext`, `FormItemContext`) and a shared `useFormField` hook rather than props drilling.
+- Client-only components that consume Next.js theme or toast providers are marked with `'use client'` at the top of the file.

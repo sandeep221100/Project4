@@ -1,0 +1,3 @@
+- Each database table lives in its own file under `src/schema/` and is re-exported from `src/schema/index.ts`, keeping the schema registry as a single aggregation point.
+- Every table definition pairs a Drizzle `pgTable` with a `createInsertSchema(...).omit({ id })` Zod schema and derives a read type via `typeof table.$inferSelect`, providing both insert validation and select typing.
+- Runtime configuration is validated eagerly at module load by throwing if `DATABASE_URL` is missing, used both in the Drizzle client initializer and in `drizzle.config.ts`.

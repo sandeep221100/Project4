@@ -1,0 +1,1 @@
+Vite-based React sandbox that auto-discovers mockup components under src/components/mockups and renders them on demand at /preview/:ComponentName for workspace canvas previews.

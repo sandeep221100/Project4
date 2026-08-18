@@ -1,0 +1,6 @@
+- Screen routing is implemented as boolean flags in `App.tsx` (`showLanding`, `showRoleSelect`, `showResumeImport`, `review`, `showResume`, `showJobSearchGate`, `pagesOpen`) rather than a URL router, with each flag rendering exactly one top-level screen.
+- User progress is persisted to `localStorage` under a versioned key (`job-application-master-profile-v1`, `job-application-resume-settings-v1`) and loaded with graceful fallbacks that ignore corrupt values.
+- Question-to-data mapping is centralized in `masterProfile.ts` via `QUESTION_SEMANTIC_MAPPINGS`, where each entry maps a numeric question id to a dot-notation semantic field and a normalized `MasterProfile` path, keeping the UI decoupled from storage schema changes.
+- Conditional visibility of follow-up questions is driven by a static `conditionalGroups` table in `App.tsx` that pairs a parent question id with child ids, evaluated through `visibleForQuestion` against the current answer map.
+- Input typing is inferred from question text heuristics (`fieldType`, `isLongAnswer`, `isCaseSensitive`) so the same `QuestionCard` component renders yes/no toggles, textareas, or typed inputs without per-question logic.
+- Each user-facing button and input carries a `data-testid` attribute following a consistent naming pattern (`button-*`, `input-*`, `text-*`, `panel-*`) to support automated testing.

@@ -1,0 +1,4 @@
+- All packages inherit strict TypeScript settings from the root tsconfig.base.json (strictNullChecks, noImplicitAny, isolatedModules, ES2022 target).
+- Shared runtime types and schemas live exclusively in the lib/* packages and are imported by consumer packages rather than redefined locally.
+- Workspace-wide dependency versions are pinned through the pnpm catalog so every child resolves identical package versions.
+- Native/binary dependencies are restricted to only those explicitly listed in onlyBuiltDependencies to keep installs fast and reproducible.

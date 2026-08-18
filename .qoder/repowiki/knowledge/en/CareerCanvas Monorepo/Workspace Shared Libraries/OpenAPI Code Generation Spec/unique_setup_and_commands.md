@@ -1,0 +1,1 @@
+Run `pnpm run codegen` inside this directory (which invokes Orval against `openapi.yaml` and then triggers `typecheck:libs` at the workspace root). Output is written into sibling libraries under `lib/api-client-react/src/generated` and `lib/api-zod/src/generated/types`.

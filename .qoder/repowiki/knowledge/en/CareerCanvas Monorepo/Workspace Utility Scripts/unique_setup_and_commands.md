@@ -1,0 +1,1 @@
+Run `pnpm hello` to execute the sample script via `tsx`, and `pnpm typecheck` to run TypeScript checking without emitting files. Install the Git hook by linking `post-merge.sh` into `.git/hooks/post-merge` so that merges automatically reinstall deps and push the DB schema.

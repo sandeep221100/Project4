@@ -1,0 +1,4 @@
+- Module-level mutable configuration (`_baseUrl`, `_authTokenGetter`) is exposed exclusively through setter functions (`setBaseUrl`, `setAuthTokenGetter`) rather than constructor options.
+- HTTP errors are surfaced as dedicated subclasses of `Error` (`ApiError`, `ResponseParseError`) carrying `status`, `statusText`, `headers`, `response`, `method`, and `url` properties instead of plain strings.
+- Response body parsing is driven by an explicit `responseType` option (`json` | `text` | `blob` | `auto`) with `auto` falling back to Content-Type inspection and body heuristics.
+- Generated API types and schema definitions are re-exported wholesale via `export *` from `./generated/*`, keeping the public surface decoupled from codegen internals.

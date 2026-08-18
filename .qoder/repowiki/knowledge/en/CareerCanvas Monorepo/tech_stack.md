@@ -1,0 +1,1 @@
+pnpm workspaces with a centralized dependency catalog; TypeScript 5.9 with shared base config; React 19 + Vite for browser apps; Express + esbuild for the Node API; Zod + Drizzle ORM as the shared schema layer in shared_libs.

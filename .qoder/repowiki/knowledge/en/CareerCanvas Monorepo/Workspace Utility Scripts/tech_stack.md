@@ -1,0 +1,1 @@
+TypeScript with ESM, executed at runtime via `tsx`; build/typecheck via `tsc`; package manager is pnpm with workspace catalogs for dependency resolution.

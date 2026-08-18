@@ -1,0 +1,1 @@
+Provides a generated TypeScript API client for React apps, wrapping fetch with configurable base URL and bearer token injection, plus typed error classes.

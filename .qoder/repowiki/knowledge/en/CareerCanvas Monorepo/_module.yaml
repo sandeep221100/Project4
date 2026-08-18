@@ -1,0 +1,19 @@
+schema_version: 1
+module_path: ""
+title: CareerCanvas Monorepo
+scope:
+    - package.json
+    - pnpm-workspace.yaml
+    - tsconfig.base.json
+    - tsconfig.json
+    - .gitignore
+    - .npmrc
+    - .replitignore
+    - questionnaire.csv
+    - questions.py
+    - replit.md
+    - pnpm-lock.yaml
+    - pnpm-workspace.yaml.backup
+source_files: []
+depends_on: []
+related_to: []

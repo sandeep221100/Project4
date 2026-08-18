@@ -1,0 +1,1 @@
+Shared PostgreSQL database client and Drizzle ORM schema package that exposes a typed connection pool, query builder, and Zod-validated table schemas to other workspace packages.

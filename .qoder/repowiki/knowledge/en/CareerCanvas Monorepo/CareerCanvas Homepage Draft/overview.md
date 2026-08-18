@@ -1,0 +1,1 @@
+Static HTML/CSS landing page draft for CareerCanvas that showcases a single-profile-to-multiple-resumes value proposition with embedded resume mockups and a three-step process.

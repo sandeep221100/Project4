@@ -1,0 +1,1 @@
+A private TypeScript library that re-exports generated Zod schemas and types for API request/response validation.

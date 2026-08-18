@@ -1,0 +1,1 @@
+React 18 + Vite + TypeScript; UI built from shadcn/ui primitives (Radix UI) styled with Tailwind CSS v4 via @tailwindcss/vite; uses chokidar for live file watching, fast-glob for component discovery, and Replit's cartographer/runtime-error-modal dev plugins.

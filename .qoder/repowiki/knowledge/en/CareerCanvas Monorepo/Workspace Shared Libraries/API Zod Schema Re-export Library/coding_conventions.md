@@ -1,0 +1,1 @@
+- Generated artifacts live under `src/generated/` and are exposed through a barrel export in `src/index.ts` rather than imported directly by consumers.

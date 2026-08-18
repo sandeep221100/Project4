@@ -1,0 +1,1 @@
+Defines the canonical OpenAPI specification and Orval codegen configuration that generates React Query API clients and Zod schemas consumed by other workspace libraries.

@@ -1,0 +1,3 @@
+- Each package is a private TypeScript module exposing a single entry point via the `exports` field in package.json.
+- Runtime validation uses Zod schemas — either generated from the OpenAPI spec (`api-zod`) or derived from Drizzle tables via `drizzle-zod` (`db`).
+- Dependency versions are pinned centrally through the pnpm workspace catalog rather than declared inline in each package.

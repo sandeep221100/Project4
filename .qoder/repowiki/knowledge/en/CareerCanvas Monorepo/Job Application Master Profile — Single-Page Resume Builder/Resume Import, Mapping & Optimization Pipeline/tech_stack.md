@@ -1,0 +1,1 @@
+pdfjs-dist + mammoth.browser for PDF/DOCX text extraction; jsPDF for PDF rendering; docx.js for .docx generation; all running in the browser (worker URL loaded for pdfjs worker).

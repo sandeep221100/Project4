@@ -73,6 +73,7 @@ onlyBuiltDependencies:
   - esbuild
   - msw
   - unrs-resolver
+  - tesseract.js
 
 overrides:
   # replit uses linux-x64 only, we can exclude all other platforms
@@ -155,5 +156,6 @@ overrides:
   esbuild: "0.27.3"
 
 allowBuilds:
-  core-js: false
-  esbuild: false
+  core-js: set this to true or false
+  esbuild: set this to true or false
+  tesseract.js: set this to true or false

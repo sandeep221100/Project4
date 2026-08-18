@@ -1,0 +1,8 @@
+schema_version: 1
+module_path: shared_libs/db
+title: Database Client & Schema Package (@workspace/db)
+scope:
+    - lib/db/
+source_files: []
+depends_on: []
+related_to: []

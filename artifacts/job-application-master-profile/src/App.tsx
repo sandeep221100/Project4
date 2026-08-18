@@ -19,6 +19,7 @@ import {
 } from './questionnaire';
 import Landing from './Landing';
 import RoleSelect, { roleLabel, type RoleId } from './RoleSelect';
+import ResumeImport from './ResumeImport';
 import ResumeBuilder from './ResumeBuilder';
 import { defaultResumeSettings, downloadResumeDocx, downloadResumePdf, mapResume } from './resumeMapper';
 import { masterProfileFromAnswers, normalizeAnswerMap, type MasterProfile } from './masterProfile';
@@ -511,6 +512,7 @@ function App() {
   const [selectedRole, setSelectedRole] = useState<string | null>(initialDraft.selectedRole ?? null);
   const [showLanding, setShowLanding] = useState(true);
   const [showRoleSelect, setShowRoleSelect] = useState(false);
+  const [showResumeImport, setShowResumeImport] = useState(false);
   const [review, setReview] = useState(false);
   const [showResume, setShowResume] = useState(false);
   const [showJobSearchGate, setShowJobSearchGate] = useState(false);
@@ -643,6 +645,7 @@ function App() {
     setJobSearchOptIn(null);
     setPagesOpen(false);
     setResetOpen(false);
+    setShowResumeImport(false);
     localStorage.removeItem(STORAGE_KEY);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -671,11 +674,34 @@ function App() {
           setShowJobSearchGate(false);
           setJobSearchOptIn(null);
           setShowRoleSelect(false);
+          setShowResumeImport(true);
           window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
         onBack={() => {
           setShowRoleSelect(false);
           setShowLanding(true);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+      />
+    );
+  }
+
+  if (showResumeImport) {
+    return (
+      <ResumeImport
+        roleLabel={roleLabel(selectedRole) ?? 'this category'}
+        onCreateNew={() => {
+          setShowResumeImport(false);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+        onUpload={(importedAnswers) => {
+          setAnswers((previous) => ({ ...previous, ...importedAnswers }));
+          setShowResumeImport(false);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+        onBack={() => {
+          setShowResumeImport(false);
+          setShowRoleSelect(true);
           window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
       />

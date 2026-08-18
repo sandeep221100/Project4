@@ -1,0 +1,1 @@
+Requires environment variables PORT and BASE_PATH at startup (vite.config.ts throws if either is missing). Run `npm run dev` for the preview server, `npm run build` to emit `dist/`, and `npm run typecheck` for TypeScript validation.

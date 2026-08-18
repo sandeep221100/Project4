@@ -1,0 +1,5 @@
+- User answers are stored as a flat `Record<number, string>` keyed by questionnaire id, then converted to a typed `MasterProfile` via the central `masterProfileFromAnswers` function rather than being passed around as raw strings.
+- Question-to-domain-field relationships are declared declaratively in `QUESTION_SEMANTIC_MAPPINGS` using the `mapping(...)` helper, keeping UI logic decoupled from schema evolution.
+- Conditional question visibility is driven by a `conditionalGroups` array of `{ parentId, childIds }` tuples evaluated against the current answer map, instead of ad-hoc boolean flags.
+- Draft state is persisted to `localStorage` with a versioned envelope (`version: 2`) and normalized on load via `normalizeAnswerMap` to tolerate legacy formats.
+- Resume output is produced by composing `mapResume` + `downloadResumePdf`/`downloadResumeDocx` from `resumeMapper.ts`, keeping rendering concerns separate from questionnaire input.

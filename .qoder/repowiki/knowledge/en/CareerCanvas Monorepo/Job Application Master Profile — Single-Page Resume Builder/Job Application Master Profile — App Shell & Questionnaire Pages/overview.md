@@ -1,0 +1,1 @@
+React application shell that drives the multi-step master profile questionnaire, role selection, resume import, and live resume/CV builder for job applications.

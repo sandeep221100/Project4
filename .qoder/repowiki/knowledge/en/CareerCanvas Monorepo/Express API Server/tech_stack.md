@@ -1,0 +1,1 @@
+Express 5, Pino + pino-http for structured request/response logging, esbuild for bundling to a single ESM `.mjs` file, Zod schemas from `@workspace/api-zod` for response validation, and Replit artifact manifest for service definition.

@@ -1,0 +1,1 @@
+`pnpm run codegen` in `lib/api-spec` regenerates the React Query client and Zod types from the OpenAPI spec and then triggers workspace-wide type checking via `pnpm -w run typecheck:libs`; `pnpm push` / `pnpm push-force` in `lib/db` apply Drizzle migrations against the configured PostgreSQL instance.

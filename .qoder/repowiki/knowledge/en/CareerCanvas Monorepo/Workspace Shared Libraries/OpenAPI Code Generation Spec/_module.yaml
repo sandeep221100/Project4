@@ -1,0 +1,10 @@
+schema_version: 1
+module_path: shared_libs/api_spec
+title: OpenAPI Code Generation Spec
+scope:
+    - lib/api-spec/
+source_files: []
+depends_on: []
+related_to:
+    - path: shared_libs/api_client_react
+    - path: shared_libs/api_zod

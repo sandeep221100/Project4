@@ -1,0 +1,1 @@
+TypeScript ESM package exposing generated OpenAPI client code; runtime uses the native `fetch` API with custom headers and response parsing; integrates with `@tanstack/react-query` for caching.

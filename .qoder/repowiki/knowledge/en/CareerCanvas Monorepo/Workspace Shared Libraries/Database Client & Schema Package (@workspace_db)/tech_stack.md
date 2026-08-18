@@ -1,0 +1,1 @@
+Drizzle ORM with PostgreSQL driver (`drizzle-orm/node-postgres`), `pg` connection pooling, `drizzle-zod` for generating Zod validation schemas from Drizzle tables, and `drizzle-kit` for schema migrations pushed via `npm run push` / `push-force`.

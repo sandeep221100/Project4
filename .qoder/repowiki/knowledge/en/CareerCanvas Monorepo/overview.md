@@ -1,0 +1,1 @@
+pnpm workspace that composes the CareerCanvas platform from an Express API server, a React resume builder SPA, a component preview sandbox, a static homepage draft, shared typed libraries, and workspace utility scripts.

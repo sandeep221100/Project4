@@ -1,0 +1,1 @@
+Plain HTML5 + CSS3 with CSS custom properties for theming; Google Fonts (DM Mono, DM Sans, Space Grotesk); no JavaScript, frameworks, or build step.

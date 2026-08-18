@@ -1,0 +1,1 @@
+A private Node/TypeScript package providing workspace utility scripts, including a post-merge git hook that reinstalls dependencies and pushes the database schema.

@@ -1,0 +1,1 @@
+React + TypeScript with Vite; Radix UI primitives styled via Tailwind CSS (shadcn-style component library); Lucide icons; client-side PDF/DOCX generation driven by the resume pipeline; localStorage for draft persistence.

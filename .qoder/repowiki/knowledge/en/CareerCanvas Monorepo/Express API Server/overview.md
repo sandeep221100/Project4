@@ -1,0 +1,1 @@
+Node.js/Express HTTP server that exposes the /api namespace (currently a healthz endpoint) with structured Pino logging, CORS, and ESM bundling via esbuild.

@@ -1,0 +1,1 @@
+React + TypeScript, Radix UI primitives (`@radix-ui/react-*`), Tailwind CSS with CSS custom properties (design tokens like `--primary`, `--border`), `class-variance-authority` for variant APIs, `react-hook-form` for form orchestration, `sonner` for toasts, `next-themes` for theme switching, and `lucide-react` for icons.

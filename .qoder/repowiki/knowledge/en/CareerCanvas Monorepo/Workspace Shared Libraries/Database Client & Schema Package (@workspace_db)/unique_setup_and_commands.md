@@ -1,0 +1,1 @@
+Requires `DATABASE_URL` environment variable at runtime and during `drizzle-kit` operations; migrations are applied with `npm run push` (safe) or `npm run push-force` (destructive) which invoke `drizzle-kit push --config ./drizzle.config.ts`.

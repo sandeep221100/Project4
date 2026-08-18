@@ -1,0 +1,1 @@
+Aggregates four private workspace libraries that together provide a single source of truth for API contracts, typed database schemas, and their generated consumers.

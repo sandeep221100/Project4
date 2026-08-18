@@ -1,0 +1,6 @@
+- Each resume section has its own dedicated parsing function (`parseExperienceEntries`, `parseEducationEntries`, `parseProjectEntries`, `parseCertificationEntries`) that accumulates entries via a shared `flushEntry` pattern over collected header/bullet lines.
+- Section boundaries are detected by matching line headers against a centralized `SECTION_PATTERNS` array of `{ regex, section }` pairs rather than ad-hoc conditionals.
+- Field extraction uses conservative regex heuristics (email, phone, LinkedIn, GitHub, date ranges, location patterns) and never invents missing data — empty fields remain blank for user review.
+- The `ResumeDocument` is built immutably: mappers return new objects with spread copies, and `optimizeResumeDocument` constructs a fresh document instead of mutating the input.
+- Exported renderers (`downloadResumePdf`, `downloadResumeDocx`) accept a mode flag (`'resume' | 'cv'`) plus `ResumeSettings` and derive layout differences (extended sections, accent colors, filenames) from those parameters.
+- Keyword and term lists (`KNOWN_SKILLS`, `KNOWN_TOOLS`, `KNOWN_QUALIFICATIONS`, `ACTION_WORDS`, `STOP_WORDS`) are declared as module-level constants and reused across normalization/matching functions.

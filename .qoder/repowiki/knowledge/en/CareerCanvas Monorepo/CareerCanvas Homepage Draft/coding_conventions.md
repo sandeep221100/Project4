@@ -1,0 +1,5 @@
+- Design tokens are declared as CSS custom properties on `:root` (colors, stroke width, border radius, muted text) and consumed throughout via `var(--...)`.
+- Decorative UI elements (orbs, axes, chart bars, icons) are constructed from minimal `<i>` elements styled with borders, backgrounds, and pseudo-elements instead of using image or SVG assets.
+- Section styling follows a consistent pattern: a `.container` wrapper, a `.kicker` label in monospace uppercase, a large `Space Grotesk` heading, and a muted `.lead` paragraph.
+- Interactive affordances use the `.editorial-badge` and `.button` classes with a shared thick-border + offset box-shadow hover effect that shifts on hover.
+- Responsive behavior is centralized in a single `@media(max-width:850px)` block that collapses grids to single-column and hides secondary nav items.

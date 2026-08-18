@@ -1,0 +1,1 @@
+Consumers must run the project's code generator before building this package so that `src/generated/api.ts` and `src/generated/types.ts` exist; without them the package fails to compile because `index.ts` re-exports those modules.

@@ -1,0 +1,2 @@
+- Scripts are written as TypeScript files under `src/` and executed directly with `tsx` rather than being built to JavaScript first.
+- Configuration files extend the repository root `tsconfig.base.json` instead of duplicating compiler options.

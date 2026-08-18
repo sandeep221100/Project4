@@ -1,0 +1,1 @@
+No build or test scripts are defined within this scope; the app is mounted into a DOM node with id `root` and relies on the surrounding project's bundler configuration (e.g., Vite) and the `@/components/*` path alias used by `ErrorBoundary` and the 404 page.

@@ -1,0 +1,1 @@
+Consumers must call `setBaseUrl(...)` and optionally `setAuthTokenGetter(...)` before invoking any generated API method to configure the target server and authentication strategy at runtime.
